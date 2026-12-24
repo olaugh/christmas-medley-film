@@ -1,0 +1,4 @@
+window.__x = { done: [], err: null }; (async () => { try {
+  const put = async (f, G) => { const base = JSON.parse(await (await fetch('/xmas/' + f, { cache: 'no-store' })).text()); for (const k in G) { const s = JSON.parse(JSON.stringify(base)); for (const p of ['g1', 'g2', 'bass', 'drums']) if (p !== G[k]) s.mix[p].mute = 1; window.pfrock.load(JSON.stringify(s)); const b = await window.pfrock.bounce(() => {}), L = b.getChannelData(0), R = b.getChannelData(1), o = new Float32Array(2 * L.length); for (let i = 0; i < L.length; i++) { o[2 * i] = L[i]; o[2 * i + 1] = R[i]; } const r = await fetch('http://127.0.0.1:8796/band-' + k + '.f32', { method: 'PUT', body: o }); window.__x.done.push([k, r.status, L.length]); } };
+  await put('band.rock', { rhythm: 'g1', lead: 'g2', bass: 'bass', drums: 'drums' }); await put('band2.rock', { mid: 'g1', high: 'g2' }); window.__x.done.push('END');
+} catch (e) { window.__x.err = String(e.stack || e); } })();

@@ -1,0 +1,16 @@
+Thank you for the motion study: it is in use. Here is a second, smaller round for the same Christmas medley film. The first round has no observations of the players below, so the animators would be guessing.
+
+Same method and same format as motion.json: real videos of real players, at least two per item where you can, each figure marked "measured", "estimated" or "general knowledge", null where you can't see it, and the source with its times. Put it next to the first study as motion-2.json, with a short motion-2.md. Please don't change the first files or anything in the project folder: another session is building there now.
+
+Most useful first. Stop whenever the evidence runs thin.
+
+1. Loud string tremolo (violin, viola, cello): strokes a second, how much bow, which part of the bow, wrist against forearm against elbow, and how these change as it fades and swells again.
+2. Choir singers, seen from the front: how far the jaw opens and how the lips are shaped on "oo", "oh", "ah" and "ee"; how long before the note the mouth opens and the breath is taken; what brows, head and shoulders do on a loud high note and on a soft one.
+3. Classical guitar, seated, slow melody over broken chords: right-hand fingers and thumb, how still the hand stays, wrist height, left-hand shifts, where the player looks.
+4. Electric bass played with the fingers, standing: finger alternation, how the thumb rests, left-hand spread, how the body moves with the drums.
+5. Piano, from the side: hand and wrist height, forearm motion in loud chords and octaves against quiet accompaniment, torso lean, and the lift after a last short chord.
+6. Double kick at about 5 to 6 strokes a second in all: what thighs, knees and ankles do, and what the upper body does meanwhile.
+7. Timpani rolls and glockenspiel: stick height soft and loud, strokes a second in a roll, how the player turns between drums, how the sound is stopped by hand.
+8. Changing instruments: a player putting one down and taking another up, with rough times for each step, and slipping on a guitar strap.
+
+After that, the more important help: I'll soon have short clips of our animated players. Please be ready to compare them with your real players, frame by frame, and to list what looks wrong, worst first, with the time, what a real player does instead, and by how much.

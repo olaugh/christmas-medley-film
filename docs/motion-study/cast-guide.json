@@ -1,0 +1,313 @@
+{
+  "perf_hash": "bda51a4ad98f",
+  "mix_sha256": "9627b3c600abc80ea26f4b81cae6da80bffcf492bbfed5c6983c99c20ba9b1b4",
+  "fps": 30,
+  "source": "build/xmas-anim",
+  "roles": [
+    {
+      "part": "solo_cello",
+      "char": "fern",
+      "chair": 1,
+      "t0": 2.247,
+      "t1": 38.187,
+      "references": [
+        "u012",
+        "bx"
+      ]
+    },
+    {
+      "part": "violin2",
+      "char": "bramble",
+      "chair": 2,
+      "t0": 14.248,
+      "t1": 167.089,
+      "references": [
+        "u011",
+        "u242",
+        "u241"
+      ]
+    },
+    {
+      "part": "cello",
+      "char": "cupid",
+      "chair": 1,
+      "t0": 14.248,
+      "t1": 167.09,
+      "references": [
+        "u012",
+        "u244",
+        "bx"
+      ]
+    },
+    {
+      "part": "violin2",
+      "char": "tinsel",
+      "chair": 1,
+      "t0": 14.248,
+      "t1": 167.089,
+      "references": [
+        "u011",
+        "u242",
+        "u241"
+      ]
+    },
+    {
+      "part": "dbass",
+      "char": "dasher",
+      "chair": 2,
+      "t0": 14.251,
+      "t1": 41.947,
+      "references": [
+        "u385"
+      ]
+    },
+    {
+      "part": "dbass",
+      "char": "prancer",
+      "chair": 1,
+      "t0": 14.251,
+      "t1": 167.092,
+      "references": [
+        "u385"
+      ]
+    },
+    {
+      "part": "violin1",
+      "char": "juniper",
+      "chair": 2,
+      "t0": 14.252,
+      "t1": 129.627,
+      "references": [
+        "u011",
+        "u241",
+        "u242"
+      ]
+    },
+    {
+      "part": "violin1",
+      "char": "pip",
+      "chair": 1,
+      "t0": 14.252,
+      "t1": 167.087,
+      "references": [
+        "u011",
+        "u241",
+        "u242"
+      ]
+    },
+    {
+      "part": "viola",
+      "char": "clove",
+      "chair": 1,
+      "t0": 14.253,
+      "t1": 167.088,
+      "references": [
+        "u243",
+        "u444"
+      ]
+    },
+    {
+      "part": "viola",
+      "char": "marzipan",
+      "chair": 2,
+      "t0": 14.253,
+      "t1": 125.277,
+      "references": [
+        "u243",
+        "u444"
+      ]
+    },
+    {
+      "part": "cello",
+      "char": "fern",
+      "chair": 2,
+      "t0": 46.098,
+      "t1": 87.502,
+      "references": [
+        "u012",
+        "u244",
+        "bx"
+      ]
+    },
+    {
+      "part": "rhythm",
+      "char": "mrs_claus",
+      "chair": 1,
+      "t0": 53.251,
+      "t1": 87.509,
+      "references": [
+        "ay",
+        "ax",
+        "g17"
+      ]
+    },
+    {
+      "part": "drums",
+      "char": "blitzen",
+      "chair": 1,
+      "t0": 53.263,
+      "t1": 167.122,
+      "references": [
+        "d1",
+        "d3",
+        "a25"
+      ]
+    },
+    {
+      "part": "lead",
+      "char": "rudolph",
+      "chair": 1,
+      "t0": 54.282,
+      "t1": 167.137,
+      "references": [
+        "g11",
+        "g10",
+        "g6"
+      ]
+    },
+    {
+      "part": "solo_cello",
+      "char": "fern",
+      "chair": 1,
+      "t0": 110.378,
+      "t1": 127.446,
+      "references": [
+        "u012",
+        "bx"
+      ]
+    },
+    {
+      "part": "rhythm",
+      "char": "mrs_claus",
+      "chair": 1,
+      "t0": 128.589,
+      "t1": 167.121,
+      "references": [
+        "ay",
+        "ax",
+        "g17"
+      ]
+    },
+    {
+      "part": "cello",
+      "char": "fern",
+      "chair": 2,
+      "t0": 129.659,
+      "t1": 167.09,
+      "references": [
+        "u012",
+        "u244",
+        "bx"
+      ]
+    },
+    {
+      "part": "mid",
+      "char": "marzipan",
+      "chair": 1,
+      "t0": 129.669,
+      "t1": 167.117,
+      "references": [
+        "ax",
+        "g11"
+      ]
+    },
+    {
+      "part": "high",
+      "char": "juniper",
+      "chair": 1,
+      "t0": 132.531,
+      "t1": 167.137,
+      "references": [
+        "g11",
+        "g6"
+      ]
+    }
+  ],
+  "conductor": {
+    "references": [
+      "c7",
+      "c24"
+    ],
+    "suggested_pulses_per_bar": {
+      "rest": 4,
+      "carol": 1,
+      "green": 2,
+      "joy": 4,
+      "tag": 1,
+      "end": 4
+    },
+    "basis": "estimated"
+  },
+  "kit_conflicts": [
+    {
+      "t": 70.2839,
+      "frame": 2109,
+      "sounds": [
+        "snare",
+        "ride",
+        "tom1"
+      ],
+      "suggested_visible": [
+        "snare",
+        "tom1"
+      ],
+      "basis": "estimated"
+    },
+    {
+      "t": 87.0007,
+      "frame": 2610,
+      "sounds": [
+        "crash1",
+        "crash2",
+        "snare"
+      ],
+      "suggested_visible": [
+        "crash1",
+        "crash2"
+      ],
+      "basis": "estimated"
+    },
+    {
+      "t": 157.5374,
+      "frame": 4726,
+      "sounds": [
+        "ride",
+        "tom1",
+        "snare"
+      ],
+      "suggested_visible": [
+        "snare",
+        "tom1"
+      ],
+      "basis": "estimated"
+    },
+    {
+      "t": 162.3212,
+      "frame": 4870,
+      "sounds": [
+        "crash1",
+        "crash2",
+        "snare"
+      ],
+      "suggested_visible": [
+        "crash1",
+        "crash2"
+      ],
+      "basis": "estimated"
+    },
+    {
+      "t": 166.6196,
+      "frame": 4999,
+      "sounds": [
+        "snare",
+        "crash1",
+        "crash2"
+      ],
+      "suggested_visible": [
+        "crash1",
+        "crash2"
+      ],
+      "basis": "estimated"
+    }
+  ]
+}

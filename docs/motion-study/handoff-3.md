@@ -1,0 +1,13 @@
+# Singing study · implementation handoff
+
+John has rejected both singers in the current previews. Seven of eight are elves, so lead with the elf and address the reindeer's muzzle as a distinct geometry problem. Read motion-3.md and motion-3.json beside this file. The JSON contains frame-specific critiques, source links and four worked proposal curves. The shape ratios and curves are estimates for art direction, not measured character geometry.
+
+Read the live DESIGN.md and motion implementation first. Preserve the ongoing character work and work with its owner. Use cast.notes and live perf.json for each singer. Keep the score and audio timing. Copy the two study files into the project's motion reference folder if useful. Do not hard-code the study's absolute path.
+
+Implement separate mouth opening, width, roundness and smile. On elves, reduce the persistent open grin in the soft 104 s passage. Keep the smile corners relaxed through rounded vowels, and let the eyes, brows and head support the mood. On the reindeer, move the lower jaw and chin beneath a coherent upper muzzle. Keep the nose attached to the upper muzzle and the lip seam attached to the moving face from the front and side. Verify that a smaller opening also changes its silhouette. Use the proposed values only after calibrating the closed-mouth width, head height and rig controls on rendered images.
+
+Use the four proposed curves as starting points for fast and slow passages. Their phrase start is the first actual score event, including 62.4545 s. Their jaw degrees and normalized chest/lid values are approximate artistic controls, not joint measurements. Use explicit consonant preparation and note transitions derived from the live events. The suggested -0.10 to -0.04 s shape preparation is a tunable experiment, not a measured rule. Avoid adding jaw oscillation at vibrato frequency. Do not synchronize all eight blinks, head turns or breath shapes.
+
+Render the elf and reindeer front and side at 104 s and 63.4 s. Also render the entire eight-person choir at the real camera width for the soft and fast phrases, with final sound. Include a wider shot or still at the film's output size. Inspect every frame around syllable transitions and blink cycles, then watch in motion. Compare the new work with the existing previews and the references in the study.
+
+Return the paths, film start times, fps, adopted controls and outstanding defects. Flag any unchanged or inaccessible feature. Send the new clips back for an independent frame-by-frame review. Do not alter the frozen mix or invent a different vocal score.

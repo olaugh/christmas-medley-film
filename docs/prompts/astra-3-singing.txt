@@ -1,0 +1,59 @@
+Third study for the Christmas medley film: SINGING.
+
+You did two motion studies for this film, and both are in use. The weak spot now is the choir. I have rejected BOTH kinds of singer as they are now, the elf as well as the reindeer: they look uncanny, not charming. Seven of the eight singers are elves, so the elf matters most in the picture, and the reindeer is the harder one. Please study how convincing, appealing singing is done, by real choirs and by animated characters, and tell us what to change. The numbers from your second study (vowel width and opening) are already built in; they made the mouths correct but not alive.
+
+
+LOOK AT OURS FIRST
+
+build/xmas-anim/astra-singing/
+  ours-elf-104.0s.mp4                        an elf (stand-in body and hair; judge the face and the movement)
+  ours-reindeer-smaller-104.0s.mp4           the reindeer now, mouth about half as open as at first (slow, soft)
+  ours-reindeer-smaller-63.4s.mp4            the same, fast and loud
+  ours-reindeer-first-too-wide-frames.png    the first version, mouth far too big: frames .4 s apart
+
+The number is the film time where the clip starts. If one of the reindeer clips isn't there yet, it will be within a few minutes. 30 frames per second, final sound. Left: face. Right: upper body or side.
+
+What we see ourselves: the mouth is nearly always a wide open grin, whatever the vowel; the corners stay up; the eyes stay wide open and unchanged; the head and body hardly take part; every syllable has the same weight; on the reindeer the mouth looks like a hole cut across the snout. Tell us what we have missed. Please go through the clips frame by frame and list the faults, worst first, with clip time and frame.
+
+
+THE CHOIR IN THE FILM
+
+- Eight singers in two rows: seven elves and one reindeer (the lowest voice). Big heads, very large eyes, small bodies, cute style. The elves have small drawn mouths and button noses; the reindeer has a short furry snout with the nose on top.
+- They are seen as a group of eight, waist up or full figure, for 3 to 6 seconds at a time, at 15.0, 62.5, 101.8 and 141.1 s, and small in the background of other shots. No close-up of the reindeer. A head is between a fourteenth and a ninth of the picture's width.
+- What they sing:
+    15.0 - 24.0    one very long soft chord, "oo" opening slowly to "oh"
+    62.5 - 86.9    fast and loud, "Glo-ri-ya, a-le-lu-ya" over and over, with rock band; syllables 0.3 to 1.0 s
+    101.8 - 114.6  slow and soft, wordless: "noo-oh, lo-ah, ah-oo, meh-ee", 2 s for each
+    114.7 - 127    "a-le-lu-ya, glo-ri-ya", building up
+    129.7 - 167.1  joyful and loud, the same words
+- The exact list of syllables with times is in build/xmas-anim/perf.json, under parts, choir_s / choir_a / choir_t / choir_b: t, end, cons, vowel, then (the vowel it moves to), vel (loudness).
+
+
+WHAT WE CAN MOVE
+
+Mouth: open, wide, round, smile (each on its own, any curve over time), and the jaw. Cheeks and lower lids lift with the smile; lower lids also on their own. Upper lids, eye direction, brows (raise, frown, sad). Head and neck, chest and shoulders (breath), spine lean and sway, weight from foot to foot, arms and hands. On the reindeer also the ears. The tongue and teeth show inside the mouth but have no movement of their own yet; say if that matters at this size.
+
+
+QUESTIONS, most important first
+
+1. What makes a singing cartoon animal appealing instead of uncanny? Study several good examples of animated animals with a muzzle singing. How far does the mouth open compared with the head and the snout? How wide does it get compared with the closed mouth? Does the jaw drop, or do only the lips move? How much is carried by head, brows, eyes and body instead? How many of the syllables get a mouth shape of their own, and how many are skipped or merged? We want the principles and the proportions only. Our designs are original, so nothing that copies a particular character.
+2. The same for small-mouthed, big-eyed characters of human kind.
+3. Fast text (0.3 to 0.5 s per syllable): which shapes must be seen, which can be dropped, how early does the mouth move before the sound, how much does it close between syllables?
+4. Long notes (2 to 9 s): what keeps moving? Mouth, breath, vibrato, head, brows, eyes; how much and how slowly?
+5. Breath: how can we see it before an entry, and how long before? Which parts move, in which order?
+6. Loud and joyful against soft and tender: what differs in the mouth, eyes, brows, head angle and posture? When do singers smile while they sing, and when not?
+7. The choir as a group: what do they share (breath, sway, looking at the conductor) and how far apart are they in time and in size? How do a few of them stand out without looking odd?
+8. Would it look better if some of our singers held folders or song books, sang with closed eyes at times, or turned to each other? What do good choirs and good animated choirs do?
+9. At our size in the picture, what can be left out completely?
+
+
+WHAT WE NEED BACK
+
+Next to your other studies, in the same form (motion-3.md, motion-3.json, claude-handoff-3.md):
+- for each finding: the source with a link and time, measured / estimated / general knowledge, and unknown where you can't tell;
+- mouth shapes as fractions of the CLOSED mouth's width and of the head's height, separately for elf and reindeer: for oo, oh, ah, eh, ee, and the consonants g, r, l, y, n, m;
+- timing in seconds relative to the start of the sung vowel;
+- one worked example for each kind of singing: curves with time and value for mouth, jaw, head, brows, lids and chest over "Glo-ri-ya, a-le-lu-ya" at 62.5 s, and over the soft passage at 101.8 s, one for an elf and one for the reindeer;
+- a short list "do this first", with the five changes that would help most.
+
+Please don't change anything in the project folder. We'll send new clips back to you for a second look.

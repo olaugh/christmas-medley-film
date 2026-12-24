@@ -1,0 +1,2108 @@
+[
+  {
+    "player": "cello",
+    "technique": "unmeasured tremolo, two swells",
+    "sources": [
+      {
+        "video": "Cello — Right Hand Inflections",
+        "url": "https://www.youtube.com/watch?v=AxfHIBHdCoI",
+        "from": "0:28.530",
+        "to": "0:40.200",
+        "fps": 30,
+        "view": "front, low-resolution teaching close-up",
+        "forearm_px": null,
+        "basis": "measured",
+        "lesson_url": "https://timbreandorchestration.org/tor/modules/instruments/isfee/cello/right-hand-inflections/example-3"
+      }
+    ],
+    "events": [],
+    "amplitude": [
+      {
+        "what": "one-way projected travel / approximate full stick",
+        "forearms": null,
+        "basis": "estimated",
+        "window_s": [
+          30.79,
+          31.23
+        ],
+        "fraction_range": [
+          0.01,
+          0.02
+        ],
+        "strokes_s": null
+      },
+      {
+        "what": "one-way projected travel / approximate full stick",
+        "forearms": null,
+        "basis": "estimated",
+        "window_s": [
+          32.9,
+          33.5
+        ],
+        "fraction_range": [
+          0.025,
+          0.04
+        ],
+        "strokes_s": null
+      },
+      {
+        "what": "one-way projected travel / approximate full stick",
+        "forearms": null,
+        "basis": "estimated",
+        "window_s": [
+          36.9,
+          37.35
+        ],
+        "fraction_range": [
+          0.045,
+          0.065
+        ],
+        "strokes_s": null
+      },
+      {
+        "what": "one-way projected travel / approximate full stick",
+        "forearms": null,
+        "basis": "estimated",
+        "window_s": [
+          37.35,
+          37.9
+        ],
+        "fraction_range": [
+          0.11,
+          0.14
+        ],
+        "strokes_s": null
+      },
+      {
+        "what": "visual reversal count across latter swell",
+        "forearms": null,
+        "basis": "estimated",
+        "window_s": [
+          36.9,
+          37.9
+        ],
+        "cycles": 6,
+        "strokes_s": 12
+      },
+      {
+        "what": "approximate contact from frog as fraction of stick",
+        "forearms": null,
+        "basis": "estimated",
+        "fraction_range": [
+          0.5,
+          0.6
+        ]
+      },
+      {
+        "what": "audio envelope peak, not a visual count",
+        "forearms": null,
+        "basis": "measured",
+        "window_s": [
+          30.03,
+          31.13
+        ],
+        "modulation_Hz": 11.4,
+        "rms_relative_dB": 0
+      },
+      {
+        "what": "audio envelope peak, not a visual count",
+        "forearms": null,
+        "basis": "measured",
+        "window_s": [
+          32.73,
+          33.83
+        ],
+        "modulation_Hz": 11.9,
+        "rms_relative_dB": 8
+      },
+      {
+        "what": "audio envelope peak, not a visual count",
+        "forearms": null,
+        "basis": "measured",
+        "window_s": [
+          37.03,
+          38.13
+        ],
+        "modulation_Hz": 11.8,
+        "rms_relative_dB": 19
+      }
+    ],
+    "angles": [],
+    "joint_share": null,
+    "body": [
+      {
+        "part": "hand and forearm",
+        "observation": "The wrist rocks visibly with the grip. The forearm follows the longer sweeps. No isolated wrist angle.",
+        "basis": "estimated"
+      },
+      {
+        "part": "elbow",
+        "observation": "Suspended. The stick slopes down to screen right and levels over the second swell as the arm changes plane.",
+        "basis": "estimated",
+        "window_s": [
+          36.9,
+          37.9
+        ]
+      }
+    ],
+    "gaze": [],
+    "variation": null,
+    "confidence": "medium",
+    "gaps": "Travel uses projected hand displacement and a near-level stick as scale. Perspective, blur and pitch changes limit the comparison. Audio windows are aligned approximately to the player clock. No calibrated joint fractions.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": [
+        "doubling the rate by counting full cycles as strokes",
+        "pumping the upper arm on every reversal",
+        "resetting the bow at the dynamic minimum"
+      ]
+    },
+    "id": "tr-c",
+    "animator_note": "Keep the small oscillation running through the valley. Widen the excursion as the sound opens out. Let the elbow carry the slower change of string plane independently."
+  },
+  {
+    "player": "violin",
+    "technique": "tremolo fading away",
+    "sources": [
+      {
+        "video": "Tremolo on the Violin",
+        "url": "https://www.youtube.com/watch?v=4E8rMLHIpag",
+        "from": "0:29.390",
+        "to": "0:34.500",
+        "fps": 30,
+        "view": "tip tracked against dark background, resting stick for scale",
+        "forearm_px": null,
+        "basis": "measured"
+      }
+    ],
+    "events": [],
+    "amplitude": [
+      {
+        "what": "tip reversals, one stroke per extremum-to-extremum traverse",
+        "forearms": null,
+        "basis": "measured",
+        "window_s": [
+          29.49,
+          29.957
+        ],
+        "strokes": 6,
+        "elapsed_frames": 14,
+        "strokes_s": 12.86
+      },
+      {
+        "what": "one-way projected travel / approximate full stick",
+        "forearms": null,
+        "basis": "estimated",
+        "window_s": [
+          29.49,
+          29.957
+        ],
+        "fraction_range": [
+          0.06,
+          0.08
+        ],
+        "strokes_s": null
+      },
+      {
+        "what": "tip reversals, one stroke per extremum-to-extremum traverse",
+        "forearms": null,
+        "basis": "measured",
+        "window_s": [
+          31.92,
+          32.253
+        ],
+        "strokes": 4,
+        "elapsed_frames": 10,
+        "strokes_s": 12.0
+      },
+      {
+        "what": "one-way projected travel / approximate full stick",
+        "forearms": null,
+        "basis": "estimated",
+        "window_s": [
+          31.92,
+          32.253
+        ],
+        "fraction_range": [
+          0.03,
+          0.04
+        ],
+        "strokes_s": null
+      },
+      {
+        "what": "contact from frog, fraction of stick",
+        "forearms": null,
+        "basis": "estimated",
+        "fraction": 0.75
+      }
+    ],
+    "angles": [],
+    "joint_share": null,
+    "body": [],
+    "gaze": [],
+    "variation": null,
+    "confidence": "medium",
+    "gaps": "Short counts. A frame of uncertainty affects the rate. Camera projection changes with bow angle. Grip partly cropped, elbow contribution unknown.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": [
+        "doubling the rate by counting full cycles as strokes",
+        "pumping the upper arm on every reversal",
+        "resetting the bow at the dynamic minimum"
+      ]
+    },
+    "id": "tr-v",
+    "animator_note": "Put the crossing toward the tip. The reversal spacing stays similar as the distance contracts. Blend the last little tremor to rest."
+  },
+  {
+    "player": "violin / viola",
+    "technique": "upper-string tremolo demonstration",
+    "sources": [
+      {
+        "video": "How to play viola violin tremolo 트레몰로 하는 법",
+        "url": "https://www.youtube.com/watch?v=-dIj5K_c4Mc",
+        "from": "0:15.400",
+        "to": "0:16.110",
+        "fps": 24,
+        "view": "check-marked example only, before the X",
+        "forearm_px": null,
+        "basis": "measured"
+      }
+    ],
+    "events": [],
+    "amplitude": [
+      {
+        "what": "projected grip excursion",
+        "forearms": null,
+        "basis": "estimated",
+        "range_F": [
+          0.08,
+          0.14
+        ],
+        "strokes_s": null
+      }
+    ],
+    "angles": [],
+    "joint_share": null,
+    "body": [
+      {
+        "part": "bow",
+        "observation": "Upper half. The wrist yields at reversals and the elbow has little lateral travel.",
+        "basis": "estimated"
+      }
+    ],
+    "gaze": [],
+    "variation": null,
+    "confidence": "low",
+    "gaps": "Shared lesson. Instrument size not independently established. Too few distinct frames for a reliable speed, music overlays the demonstration. No independent viola swell.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": [
+        "doubling the rate by counting full cycles as strokes",
+        "pumping the upper arm on every reversal",
+        "resetting the bow at the dynamic minimum"
+      ]
+    },
+    "id": "tr-u",
+    "animator_note": "Use this view to compare the grip with the elbow. The hand changes direction quickly against a much steadier elbow."
+  },
+  {
+    "player": "choir",
+    "technique": "connected oo oh ah ay ee",
+    "sources": [
+      {
+        "video": "eClip Arts Unit Virtual Choral Warm Ups: Vowel Production",
+        "url": "https://www.youtube.com/watch?v=vlQebEJdRC4",
+        "from": "2:27.720",
+        "to": "2:32.600",
+        "fps": 25,
+        "view": "front, instructor in purple, microphone near chin",
+        "forearm_px": null,
+        "basis": "measured"
+      }
+    ],
+    "events": [
+      {
+        "what": "oo already shaped by this frame, minimum observed lead",
+        "at_s": 147.72,
+        "anchor_s": 147.93,
+        "anchor": "approximate sustained oo onset",
+        "ms": -210,
+        "spread_ms": null,
+        "basis": "estimated"
+      },
+      {
+        "what": "inhalation starts",
+        "at_s": null,
+        "anchor_s": 147.93,
+        "anchor": "approximate sustained oo onset",
+        "ms": null,
+        "spread_ms": null,
+        "basis": "estimated"
+      }
+    ],
+    "amplitude": [
+      {
+        "what": "outer width and vertical inner opening / same singer’s ee width",
+        "forearms": null,
+        "basis": "estimated",
+        "vowel": "oo",
+        "at_s": 148.2,
+        "width_ratio": 0.65,
+        "opening_ratio": 0.09,
+        "approx_uncertainty_ratio": 0.1,
+        "jaw_deg": null
+      },
+      {
+        "what": "outer width and vertical inner opening / same singer’s ee width",
+        "forearms": null,
+        "basis": "estimated",
+        "vowel": "oh",
+        "at_s": 148.84,
+        "width_ratio": 0.74,
+        "opening_ratio": 0.35,
+        "approx_uncertainty_ratio": 0.1,
+        "jaw_deg": null
+      },
+      {
+        "what": "outer width and vertical inner opening / same singer’s ee width",
+        "forearms": null,
+        "basis": "estimated",
+        "vowel": "ah",
+        "at_s": 149.64,
+        "width_ratio": 0.98,
+        "opening_ratio": 0.51,
+        "approx_uncertainty_ratio": 0.1,
+        "jaw_deg": null
+      },
+      {
+        "what": "outer width and vertical inner opening / same singer’s ee width",
+        "forearms": null,
+        "basis": "estimated",
+        "vowel": "ee",
+        "at_s": 151.84,
+        "width_ratio": 1.0,
+        "opening_ratio": 0.14,
+        "approx_uncertainty_ratio": 0.1,
+        "jaw_deg": null
+      }
+    ],
+    "angles": [],
+    "joint_share": null,
+    "body": [
+      {
+        "part": "lips",
+        "observation": "oo projects and rounds, oh makes a taller oval, ah opens broadly, ee stretches sideways with teeth showing.",
+        "basis": "estimated"
+      }
+    ],
+    "gaze": [],
+    "variation": null,
+    "confidence": "medium",
+    "gaps": "Demonstrator, not a section average. Outer width and inner opening include perspective and visible teeth. Lower edge partly obscured on ah. No reliable chin landmark, inhale start or loud/soft comparison.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": [
+        "animating every entrance with a shrug",
+        "closing the mouth between connected vowels",
+        "turning a lip gap into a jaw angle"
+      ]
+    },
+    "id": "ch-v",
+    "animator_note": "Shape oo in advance. Open vertically through oh to ah, then widen the corners and narrow the gap for ee. Keep the transitions connected. Width and opening need separate controls."
+  },
+  {
+    "player": "choir",
+    "technique": "higher sustained ee with diminuendo",
+    "sources": [
+      {
+        "video": "Messa di voce exercise 27: New Year, New Voice Series",
+        "url": "https://www.youtube.com/watch?v=72Q1-fAj1y4",
+        "from": "0:38.640",
+        "to": "0:47.300",
+        "fps": 30,
+        "view": "front-facing solo voice teacher, tight crop",
+        "forearm_px": null,
+        "basis": "measured"
+      }
+    ],
+    "events": [
+      {
+        "what": "lips already parted during transition out of speech, not inhale onset",
+        "at_s": 39.64,
+        "anchor_s": 40.4,
+        "anchor": "voiced ee after s",
+        "ms": -760,
+        "spread_ms": null,
+        "basis": "estimated"
+      },
+      {
+        "what": "sibilant begins",
+        "at_s": 40.16,
+        "anchor_s": 40.4,
+        "anchor": "voiced ee after s",
+        "ms": -240,
+        "spread_ms": null,
+        "basis": "estimated"
+      },
+      {
+        "what": "inhale begins",
+        "at_s": null,
+        "anchor_s": 40.4,
+        "anchor": "voiced ee after s",
+        "ms": null,
+        "spread_ms": null,
+        "basis": "estimated"
+      }
+    ],
+    "amplitude": [
+      {
+        "what": "higher sustained note, approximate pitch from waveform periodicity",
+        "forearms": null,
+        "basis": "estimated",
+        "window_s": [
+          41.9,
+          47.2
+        ],
+        "pitch_Hz": 525
+      },
+      {
+        "what": "relative level of sustained high vowel, same capture, short-window RMS",
+        "forearms": null,
+        "basis": "measured",
+        "windows_s": [
+          [
+            43.9,
+            44.9
+          ],
+          [
+            46.7,
+            47.2
+          ]
+        ],
+        "change_dB": -11
+      },
+      {
+        "what": "inner vertical opening / current mouth width",
+        "forearms": null,
+        "basis": "estimated",
+        "times_s": [
+          43.64,
+          46.75
+        ],
+        "ratios": [
+          0.15,
+          0.15
+        ],
+        "approx_uncertainty_ratio": 0.06,
+        "jaw_deg": null
+      }
+    ],
+    "angles": [],
+    "joint_share": null,
+    "body": [
+      {
+        "part": "brows",
+        "observation": "Remain arched. No separate pronounced lift on the higher pitch or collapse at the quiet end.",
+        "basis": "estimated"
+      },
+      {
+        "part": "head",
+        "observation": "Small downward inclination and a slight tilt. No upward throw on the rise. Eyes briefly close late in the taper.",
+        "basis": "estimated"
+      },
+      {
+        "part": "shoulders",
+        "observation": null,
+        "basis": "estimated"
+      }
+    ],
+    "gaze": [],
+    "variation": null,
+    "confidence": "medium",
+    "gaps": "Solo training example. Speech immediately before the onset, piano cue and sibilant mask the breath. Shoulder line cropped. Short audio windows aligned approximately to browser time. Pitch tracker sometimes returns half-frequency. No absolute SPL or jaw angle.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": [
+        "animating every entrance with a shrug",
+        "closing the mouth between connected vowels",
+        "turning a lip gap into a jaw angle"
+      ]
+    },
+    "id": "ch-h",
+    "animator_note": "The mouth narrows for the initial s, then opens on ee. The chin stays slightly tucked and the brows keep their asymmetric arch through the pitch rise. The mouth remains visibly open even after a substantial drop in level."
+  },
+  {
+    "player": "choir",
+    "technique": "chamber warm-up, shared la entrance",
+    "sources": [
+      {
+        "video": "MULTIVOX · C1/C1_30042025_S2_EJERCICIO33_P6_S5/video360_EJERCICIO33.mp4",
+        "url": "https://zenodo.org/records/17058101",
+        "from": "0:00.000",
+        "to": "0:02.040",
+        "fps": 29.97,
+        "view": "floral shirt facing forward, panorama x ≈ 1598",
+        "forearm_px": null,
+        "basis": "measured"
+      }
+    ],
+    "events": [
+      {
+        "what": "mouth opens",
+        "at_s": null,
+        "anchor_s": 0.6,
+        "anchor": "ensemble la",
+        "ms": null,
+        "spread_ms": null,
+        "basis": "measured"
+      },
+      {
+        "what": "inhale begins",
+        "at_s": null,
+        "anchor_s": 0.6,
+        "anchor": "ensemble la",
+        "ms": null,
+        "spread_ms": null,
+        "basis": "measured"
+      }
+    ],
+    "amplitude": [],
+    "angles": [],
+    "joint_share": null,
+    "body": [
+      {
+        "part": "head covering",
+        "observation": "Template displacement from opening frame, down positive",
+        "basis": "measured",
+        "frames": [
+          0,
+          6,
+          12,
+          18,
+          24,
+          36,
+          48,
+          60
+        ],
+        "dy_px": [
+          0,
+          -1,
+          0,
+          0,
+          -1,
+          -1,
+          -2,
+          -2
+        ]
+      },
+      {
+        "part": "screen-left shoulder fabric",
+        "observation": "Template displacement from opening frame, down positive",
+        "basis": "measured",
+        "frames": [
+          0,
+          6,
+          12,
+          18,
+          24,
+          36,
+          48,
+          60
+        ],
+        "dy_px": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "gaze": [],
+    "variation": null,
+    "confidence": "low",
+    "gaps": "Eye coverings conceal brows and gaze. Movement near a pixel is effectively unresolved. The onset belongs to the ensemble mix. Mouth resolution and clip start prevent reliable individual inhalation, vowel dimensions or timing.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": [
+        "animating every entrance with a shrug",
+        "closing the mouth between connected vowels",
+        "turning a lip gap into a jaw angle"
+      ]
+    },
+    "id": "ch-a",
+    "animator_note": "At this entrance the face stays quiet and the shoulder line barely rises. Allow a small independent head drift."
+  },
+  {
+    "player": "choir",
+    "technique": "chamber warm-up, shared la entrance",
+    "sources": [
+      {
+        "video": "MULTIVOX · C1/C1_30042025_S2_EJERCICIO33_P6_S5/video360_EJERCICIO33.mp4",
+        "url": "https://zenodo.org/records/17058101",
+        "from": "0:00.000",
+        "to": "0:02.040",
+        "fps": 29.97,
+        "view": "white top and jeans, slightly turned, panorama x ≈ 653",
+        "forearm_px": null,
+        "basis": "measured"
+      }
+    ],
+    "events": [
+      {
+        "what": "mouth opens",
+        "at_s": null,
+        "anchor_s": 0.6,
+        "anchor": "ensemble la",
+        "ms": null,
+        "spread_ms": null,
+        "basis": "measured"
+      },
+      {
+        "what": "inhale begins",
+        "at_s": null,
+        "anchor_s": 0.6,
+        "anchor": "ensemble la",
+        "ms": null,
+        "spread_ms": null,
+        "basis": "measured"
+      }
+    ],
+    "amplitude": [],
+    "angles": [],
+    "joint_share": null,
+    "body": [
+      {
+        "part": "head covering",
+        "observation": "Template displacement from opening frame, down positive",
+        "basis": "measured",
+        "frames": [
+          0,
+          6,
+          12,
+          18,
+          24,
+          36,
+          48,
+          60
+        ],
+        "dy_px": [
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0
+        ]
+      },
+      {
+        "part": "screen-left shoulder fabric",
+        "observation": "Template displacement from opening frame, down positive",
+        "basis": "measured",
+        "frames": [
+          0,
+          6,
+          12,
+          18,
+          24,
+          36,
+          48,
+          60
+        ],
+        "dy_px": [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "gaze": [],
+    "variation": null,
+    "confidence": "low",
+    "gaps": "Eye coverings conceal brows and gaze. Movement near a pixel is effectively unresolved. The onset belongs to the ensemble mix. Mouth resolution and clip start prevent reliable individual inhalation, vowel dimensions or timing.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": [
+        "animating every entrance with a shrug",
+        "closing the mouth between connected vowels",
+        "turning a lip gap into a jaw angle"
+      ]
+    },
+    "id": "ch-b",
+    "animator_note": "At this entrance the face stays quiet and the shoulder line barely rises. Allow a small independent head drift."
+  },
+  {
+    "player": "classical guitar",
+    "technique": "seated slow Gymnopédie melody and accompaniment",
+    "sources": [
+      {
+        "video": "Satie Gymnopedie no.1 ...Classical Guitar played by Michael Laucke.ogv",
+        "url": "https://commons.wikimedia.org/wiki/File:Satie_Gymnopedie_no.1_...Classical_Guitar_played_by_Michael_Laucke.ogv",
+        "from": "0:53.000",
+        "to": "0:56.650",
+        "fps": 29.97,
+        "view": "front, neck rising to screen right, kept_frames and scale refer to 53.0–55.8 s",
+        "forearm_px": 63.8,
+        "basis": "measured",
+        "kept_frames": 84
+      }
+    ],
+    "events": [
+      {
+        "what": "L wrist reaches local body-side extreme",
+        "at_s": 55.82,
+        "anchor_s": 56.067,
+        "anchor": "next audible attack, string unconfirmed",
+        "ms": -247,
+        "spread_ms": null,
+        "basis": "measured"
+      }
+    ],
+    "amplitude": [
+      {
+        "what": "R wrist screen span p10–90",
+        "forearms": null,
+        "basis": "measured",
+        "window_s": [
+          53,
+          55.8
+        ],
+        "span_xy_F": [
+          0.044,
+          0.077
+        ]
+      },
+      {
+        "what": "R elbow vertical span p10–90",
+        "forearms": 0.056,
+        "basis": "measured",
+        "window_s": [
+          53,
+          55.8
+        ]
+      },
+      {
+        "what": "median wrist below elbow",
+        "forearms": 0.27,
+        "basis": "measured",
+        "window_s": [
+          53,
+          55.8
+        ],
+        "clearance_F": null
+      },
+      {
+        "what": "L wrist horizontal track, positive toward nut",
+        "forearms": null,
+        "basis": "measured",
+        "times_s": [
+          55.69,
+          55.82,
+          56.09,
+          56.29,
+          56.62
+        ],
+        "x_px": [
+          241,
+          222,
+          245,
+          233,
+          215
+        ]
+      }
+    ],
+    "angles": [],
+    "joint_share": null,
+    "body": [
+      {
+        "part": "right hand",
+        "observation": "Thumb on bass side, fingers curled underneath, forearm supported at the upper edge.",
+        "basis": "estimated"
+      },
+      {
+        "part": "neck",
+        "observation": "Slants upward to screen right.",
+        "basis": "estimated",
+        "angle_deg": 22
+      }
+    ],
+    "gaze": [
+      {
+        "at": "Face angles down toward the instrument after a more forward glance. Exact eye target unresolved.",
+        "basis": "estimated"
+      }
+    ],
+    "variation": null,
+    "confidence": "medium",
+    "gaps": "Picking fingers overlap. No reliable p-i-m-a order, string clearance, contact frame or named fret. Left wrist displacement includes changes of hand shape. Small camera movement.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": [
+        "strumming the whole chord for every bass note",
+        "letting the wrist travel as far as the fingers",
+        "dragging the head along with each fret change"
+      ]
+    },
+    "id": "ny-l",
+    "animator_note": "Keep the picking wrist parked above the soundhole as the fingers work underneath. Start the fretting shift independently. The head need not track every small change of position."
+  },
+  {
+    "player": "classical guitar",
+    "technique": "seated Spanish Romance, broken chords",
+    "sources": [
+      {
+        "video": "Spanish Romance (Romanza) & Lesson for Classical Guitar",
+        "url": "https://www.youtube.com/watch?v=ineCK1aqybc",
+        "from": "0:20.320",
+        "to": "0:23.650",
+        "fps": 30,
+        "view": "frontal, picking hand low in frame and steeply raised neck",
+        "forearm_px": null,
+        "basis": "measured"
+      }
+    ],
+    "events": [],
+    "amplitude": [
+      {
+        "what": "screen excursion relative to hand width, short sample",
+        "forearms": null,
+        "basis": "estimated",
+        "window_s": [
+          20.42,
+          21.62
+        ],
+        "thumb_vertical_hand_widths": 0.23,
+        "cuff_vertical_hand_widths": 0.1,
+        "cuff_horizontal_hand_widths": 0.04,
+        "wrist_clearance": null
+      }
+    ],
+    "angles": [],
+    "joint_share": null,
+    "body": [
+      {
+        "part": "thumb",
+        "observation": "Moves toward the bass edge while the treble fingers keep moving, then returns.",
+        "basis": "estimated",
+        "window_s": [
+          20.92,
+          21.62
+        ]
+      },
+      {
+        "part": "left hand",
+        "observation": "Moves nearer the headstock. The elbow opens out.",
+        "basis": "estimated",
+        "window_s": [
+          20.32,
+          21.62
+        ]
+      }
+    ],
+    "gaze": [
+      {
+        "at": "Eyes briefly shut at the opening, face turned down toward the neck later.",
+        "basis": "estimated"
+      }
+    ],
+    "variation": null,
+    "confidence": "medium",
+    "gaps": "Some strings and fingertips are hidden behind each other. No secure named finger order or height above the string plane. Finger and cuff paths include hand rotation.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": [
+        "synchronizing every finger into a fist",
+        "carrying the thumb with every treble stroke",
+        "matching a fretting shift with a picking-arm shift"
+      ]
+    },
+    "id": "ny-r",
+    "animator_note": "The thumb projects past the treble fingers toward the neck. Fingers curl individually into the palm and re-extend while the cuff barely moves sideways. The fretting arm opens toward the nut without a matching picking-arm sweep."
+  },
+  {
+    "player": "electric bass",
+    "technique": "standing solo over drum groove",
+    "sources": [
+      {
+        "video": "Joe Dart Bass solo Vulfpeck Live at Madison Square Garden",
+        "url": "https://www.youtube.com/watch?v=1Jy1m8HvyIM",
+        "from": "0:20.060",
+        "to": "0:25.670",
+        "fps": 30,
+        "view": "foreground black shirt, live drummer behind, camera pulls back",
+        "forearm_px": null,
+        "basis": "measured"
+      }
+    ],
+    "events": [],
+    "amplitude": [],
+    "angles": [],
+    "joint_share": null,
+    "body": [
+      {
+        "part": "head",
+        "observation": "Small change of inclination compared with the flurry of notes. No separate nod for every pluck.",
+        "basis": "estimated",
+        "window_s": [
+          20.06,
+          21.73
+        ],
+        "drum_phase_ms": null
+      },
+      {
+        "part": "stance",
+        "observation": "Knees flexed in the pullback. The bass stays against the body as the player leans into it.",
+        "basis": "estimated",
+        "window_s": [
+          23.9,
+          25.66
+        ]
+      }
+    ],
+    "gaze": [
+      {
+        "at": "Face down toward playing area. Glasses obscure eye direction.",
+        "basis": "estimated"
+      }
+    ],
+    "variation": null,
+    "confidence": "low",
+    "gaps": "Moving camera and foreshortening obscure finger identity, exact pulse phase, knee angles and planted feet. Use the close views for picking mechanics.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": [
+        "locking both fingers together",
+        "bouncing the thumb off its support on every note",
+        "spreading all the fretting fingers to maximum reach throughout"
+      ]
+    },
+    "id": "eb-live",
+    "animator_note": "Keep the head inclined and allow a gradual shift of weight under the fast line. The shoulder and strap travel together. The drummer’s arm makes multiple distinct accents within the same body position."
+  },
+  {
+    "player": "electric bass",
+    "technique": "adjacent finger alternation and spread",
+    "sources": [
+      {
+        "video": "Phantom Of The Opera IRON MAIDEN Bass cover",
+        "url": "https://www.youtube.com/watch?v=1A-C-x-GQ78",
+        "from": "1:11.240",
+        "to": "1:11.640",
+        "fps": 30,
+        "view": "white bass, frontal close-up, seated",
+        "forearm_px": null,
+        "basis": "measured"
+      }
+    ],
+    "events": [],
+    "amplitude": [
+      {
+        "what": "approximate index to little finger projection in local fret intervals",
+        "forearms": null,
+        "basis": "estimated",
+        "at_s": 71.24,
+        "fret_intervals": [
+          2.5,
+          3.5
+        ]
+      }
+    ],
+    "angles": [],
+    "joint_share": null,
+    "body": [
+      {
+        "part": "picking hand",
+        "observation": "Index and middle appear to exchange positions twice in the short view. Thumb near the low string just beside the pickup.",
+        "basis": "estimated",
+        "window_s": [
+          71.24,
+          71.61
+        ]
+      }
+    ],
+    "gaze": [],
+    "variation": null,
+    "confidence": "low",
+    "gaps": "Use for the hands only. No reliable note-to-finger assignment or exact thumb contact surface. Fingers span frets without necessarily pressing them.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": [
+        "locking both fingers together",
+        "bouncing the thumb off its support on every note",
+        "spreading all the fretting fingers to maximum reach throughout"
+      ]
+    },
+    "id": "eb-f",
+    "animator_note": "One finger straightens as its neighbour curls. The other fingers hang looser and the thumb stays high. Allow the little finger to reach out while the index stays near its fret."
+  },
+  {
+    "player": "electric bass",
+    "technique": "pickup-side thumb support",
+    "sources": [
+      {
+        "video": "Iron Maiden The Prisoner Bass Cover",
+        "url": "https://www.youtube.com/watch?v=jtOqO07L2V0",
+        "from": "0:40.370",
+        "to": "0:41.040",
+        "fps": 30,
+        "view": "blue bass, diagonal close-up",
+        "forearm_px": null,
+        "basis": "measured"
+      }
+    ],
+    "events": [],
+    "amplitude": [],
+    "angles": [],
+    "joint_share": null,
+    "body": [
+      {
+        "part": "thumb",
+        "observation": "Tip appears to stay at the upper pickup edge while the two adjacent fingers move below it.",
+        "basis": "estimated"
+      },
+      {
+        "part": "torso",
+        "observation": null,
+        "basis": "estimated",
+        "drum_phase_ms": null
+      }
+    ],
+    "gaze": [],
+    "variation": null,
+    "confidence": "low",
+    "gaps": "Stance out of frame. Cannot distinguish string from pickup edge for every thumb contact or count the full pluck sequence.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": [
+        "locking both fingers together",
+        "bouncing the thumb off its support on every note",
+        "spreading all the fretting fingers to maximum reach throughout"
+      ]
+    },
+    "id": "eb-p",
+    "animator_note": "Leave the thumb tip in the pickup area and allow the active fingers to curl underneath. Keep the unused fingers tucked loosely."
+  },
+  {
+    "player": "piano",
+    "technique": "side view, quieter passage",
+    "sources": [
+      {
+        "video": "Young Pianist Podium 2013- Fatjona Maliqi.webm",
+        "url": "https://commons.wikimedia.org/wiki/File:Young_Pianist_Podium_2013-_Fatjona_Maliqi.webm",
+        "from": "1:58.000",
+        "to": "2:05.000",
+        "fps": 25,
+        "view": "side, R arm and projected shoulder–hip line",
+        "forearm_px": 51.4,
+        "basis": "measured",
+        "kept_frames": 175
+      }
+    ],
+    "events": [],
+    "amplitude": [
+      {
+        "what": "R wrist vertical span p10–90",
+        "forearms": 0.265,
+        "basis": "measured"
+      },
+      {
+        "what": "R elbow vertical span p10–90",
+        "forearms": 0.276,
+        "basis": "measured"
+      },
+      {
+        "what": "median R wrist height above elbow, positive up",
+        "forearms": -0.08,
+        "basis": "measured",
+        "height_above_keys_F": null
+      },
+      {
+        "what": "whole recording RMS",
+        "forearms": null,
+        "basis": "measured",
+        "dBFS": -22.2
+      },
+      {
+        "what": "screen height above nearby visible white-key surface at image x=155, not physical clearance",
+        "forearms": null,
+        "basis": "measured",
+        "at_s": 119,
+        "wrist_y_px": 226,
+        "index_landmark_y_px": 227,
+        "white_key_y_px": 242,
+        "wrist_above_reference_px": 16,
+        "hand_above_reference_px": 15
+      }
+    ],
+    "angles": [
+      {
+        "joint": "torso from vertical toward keys",
+        "typical_deg": 1.8,
+        "min_deg": null,
+        "max_deg": null,
+        "p10_deg": -3.9,
+        "p90_deg": 12.6,
+        "basis": "measured"
+      }
+    ],
+    "joint_share": null,
+    "body": [],
+    "gaze": [],
+    "variation": null,
+    "confidence": "medium",
+    "gaps": "Projected landmarks, with finger and key contact partly hidden. No verified octave intervals or isolated accompaniment dynamics. Hip beneath clothing.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": [
+        "raising both shoulders on every attack",
+        "locking elbow and wrist to the same curve",
+        "forcing identical releases in both arms"
+      ]
+    },
+    "id": "pn-q",
+    "animator_note": "The louder playing has more forward inclination. The wrist range changes little. Keep the elbow free."
+  },
+  {
+    "player": "piano",
+    "technique": "side view, fuller passage",
+    "sources": [
+      {
+        "video": "Young Pianist Podium 2013- Fatjona Maliqi.webm",
+        "url": "https://commons.wikimedia.org/wiki/File:Young_Pianist_Podium_2013-_Fatjona_Maliqi.webm",
+        "from": "3:22.000",
+        "to": "3:35.000",
+        "fps": 25,
+        "view": "side, R arm and projected shoulder–hip line",
+        "forearm_px": 48.8,
+        "basis": "measured",
+        "kept_frames": 325
+      }
+    ],
+    "events": [],
+    "amplitude": [
+      {
+        "what": "R wrist vertical span p10–90",
+        "forearms": 0.279,
+        "basis": "measured"
+      },
+      {
+        "what": "R elbow vertical span p10–90",
+        "forearms": 0.215,
+        "basis": "measured"
+      },
+      {
+        "what": "median R wrist height above elbow, positive up",
+        "forearms": 0.072,
+        "basis": "measured",
+        "height_above_keys_F": null
+      },
+      {
+        "what": "whole recording RMS",
+        "forearms": null,
+        "basis": "measured",
+        "dBFS": -17.4
+      },
+      {
+        "what": "screen height above nearby visible white-key surface at image x=155, not physical clearance",
+        "forearms": null,
+        "basis": "measured",
+        "at_s": 209,
+        "wrist_y_px": 222,
+        "index_landmark_y_px": 218,
+        "white_key_y_px": 236,
+        "wrist_above_reference_px": 14,
+        "hand_above_reference_px": 18
+      }
+    ],
+    "angles": [
+      {
+        "joint": "torso from vertical toward keys",
+        "typical_deg": 6.9,
+        "min_deg": null,
+        "max_deg": null,
+        "p10_deg": 2.4,
+        "p90_deg": 13,
+        "basis": "measured"
+      }
+    ],
+    "joint_share": null,
+    "body": [],
+    "gaze": [],
+    "variation": null,
+    "confidence": "medium",
+    "gaps": "Projected landmarks, with finger and key contact partly hidden. No verified octave intervals or isolated accompaniment dynamics. Hip beneath clothing.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": [
+        "raising both shoulders on every attack",
+        "locking elbow and wrist to the same curve",
+        "forcing identical releases in both arms"
+      ]
+    },
+    "id": "pn-f",
+    "animator_note": "The louder playing has more forward inclination. The wrist range changes little. Keep the elbow free."
+  },
+  {
+    "player": "piano",
+    "technique": "side view, forceful close",
+    "sources": [
+      {
+        "video": "Menan Berveniku plays in the Young Pianist Podium 2010.webm",
+        "url": "https://commons.wikimedia.org/wiki/File:Menan_Berveniku_plays_in_the_Young_Pianist_Podium_2010.webm",
+        "from": "2:10.000",
+        "to": "2:17.000",
+        "fps": 29.97,
+        "view": "side, R arm and projected shoulder–hip line",
+        "forearm_px": 47.5,
+        "basis": "measured",
+        "kept_frames": 209
+      }
+    ],
+    "events": [],
+    "amplitude": [
+      {
+        "what": "R wrist vertical span p10–90",
+        "forearms": 0.339,
+        "basis": "measured"
+      },
+      {
+        "what": "R elbow vertical span p10–90",
+        "forearms": 0.272,
+        "basis": "measured"
+      },
+      {
+        "what": "median R wrist height above elbow, positive up",
+        "forearms": -0.221,
+        "basis": "measured",
+        "height_above_keys_F": null
+      }
+    ],
+    "angles": [
+      {
+        "joint": "torso from vertical toward keys",
+        "typical_deg": 1.4,
+        "min_deg": null,
+        "max_deg": null,
+        "p10_deg": -0.5,
+        "p90_deg": 5.1,
+        "basis": "measured"
+      }
+    ],
+    "joint_share": null,
+    "body": [],
+    "gaze": [],
+    "variation": null,
+    "confidence": "medium",
+    "gaps": "Projected landmarks, with finger and key contact partly hidden. No verified octave intervals or isolated accompaniment dynamics. Hip beneath clothing.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": [
+        "raising both shoulders on every attack",
+        "locking elbow and wrist to the same curve",
+        "forcing identical releases in both arms"
+      ]
+    },
+    "id": "pn-b",
+    "animator_note": "The wrist travels vertically more than the elbow through this emphatic passage. The upper body stays close to upright."
+  },
+  {
+    "player": "piano",
+    "technique": "separated single-note ending",
+    "sources": [
+      {
+        "video": "Young Pianist Podium 2013- Fatjona Maliqi.webm",
+        "url": "https://commons.wikimedia.org/wiki/File:Young_Pianist_Podium_2013-_Fatjona_Maliqi.webm",
+        "from": "4:26.200",
+        "to": "4:26.960",
+        "fps": 25,
+        "view": "side",
+        "forearm_px": 48,
+        "basis": "measured"
+      }
+    ],
+    "events": [
+      {
+        "what": "first frame near wrist apex",
+        "at_s": 266.56,
+        "anchor_s": 266.36,
+        "anchor": "audible attack",
+        "ms": 200,
+        "spread_ms": null,
+        "basis": "measured"
+      }
+    ],
+    "amplitude": [
+      {
+        "what": "R wrist rise from low point to crest",
+        "forearms": 0.65,
+        "basis": "measured",
+        "times_s": [
+          266.28,
+          266.56,
+          266.8
+        ],
+        "y_px": [
+          214,
+          183,
+          195
+        ]
+      }
+    ],
+    "angles": [],
+    "joint_share": null,
+    "body": [],
+    "gaze": [],
+    "variation": null,
+    "confidence": "medium",
+    "gaps": "Single note. No confirmed short final chord or precise finger release. Occlusion and A/V alignment uncertain.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": [
+        "raising both shoulders on every attack",
+        "locking elbow and wrist to the same curve",
+        "forcing identical releases in both arms"
+      ]
+    },
+    "id": "pn-tail",
+    "animator_note": "The wrist rebounds and starts settling while the last sound is still in the air. Use this as a compact release reference."
+  },
+  {
+    "player": "piano",
+    "technique": "held final chord",
+    "sources": [
+      {
+        "video": "Menan Berveniku plays in the Young Pianist Podium 2010.webm",
+        "url": "https://commons.wikimedia.org/wiki/File:Menan_Berveniku_plays_in_the_Young_Pianist_Podium_2010.webm",
+        "from": "2:19.400",
+        "to": "2:21.700",
+        "fps": 29.97,
+        "view": "side, crossing arms in projection",
+        "forearm_px": 47.5,
+        "basis": "measured"
+      }
+    ],
+    "events": [
+      {
+        "what": "lift begins",
+        "at_s": 140.5,
+        "anchor_s": 139.59,
+        "anchor": "audible chord",
+        "ms": 910,
+        "spread_ms": null,
+        "basis": "estimated"
+      },
+      {
+        "what": "crest",
+        "at_s": 141.17,
+        "anchor_s": 139.59,
+        "anchor": "audible chord",
+        "ms": 1580,
+        "spread_ms": null,
+        "basis": "estimated"
+      },
+      {
+        "what": "returns toward lap",
+        "at_s": 141.51,
+        "anchor_s": 139.59,
+        "anchor": "audible chord",
+        "ms": 1920,
+        "spread_ms": null,
+        "basis": "estimated"
+      }
+    ],
+    "amplitude": [
+      {
+        "what": "rising wrist after hold",
+        "forearms": 1.37,
+        "basis": "estimated",
+        "window_s": [
+          140.5,
+          141.17
+        ]
+      }
+    ],
+    "angles": [],
+    "joint_share": null,
+    "body": [
+      {
+        "part": "arms",
+        "observation": "Apparent right arm drops first, left arcs up and then down.",
+        "basis": "estimated"
+      }
+    ],
+    "gaze": [],
+    "variation": null,
+    "confidence": "low",
+    "gaps": "Arm identity less certain in overlap. Lift scaled by nearby right forearm. Held chord, not a short stab.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": [
+        "raising both shoulders on every attack",
+        "locking elbow and wrist to the same curve",
+        "forcing identical releases in both arms"
+      ]
+    },
+    "id": "pn-hold",
+    "animator_note": "The hands separate after the sustain. One drops to the lap while the other rises. Reserve this much travel for a broad release."
+  },
+  {
+    "player": "drum kit",
+    "technique": "continuous alternating double kick, Red Hot example",
+    "sources": [
+      {
+        "video": "5 Easy Double Bass Songs - Drum Lesson",
+        "url": "https://www.youtube.com/watch?v=SsbwuGVbdPQ",
+        "from": "1:12.030",
+        "to": "1:16.860",
+        "fps": 24,
+        "view": "paired overhead and rear foot views",
+        "forearm_px": null,
+        "basis": "measured"
+      }
+    ],
+    "events": [
+      {
+        "what": "near heel high",
+        "at_s": 72.155,
+        "anchor_s": 72.322,
+        "anchor": "near heel low",
+        "ms": -167,
+        "spread_ms": null,
+        "basis": "estimated"
+      },
+      {
+        "what": "next near heel high",
+        "at_s": 72.488,
+        "anchor_s": 72.322,
+        "anchor": "near heel low",
+        "ms": 166,
+        "spread_ms": null,
+        "basis": "estimated"
+      }
+    ],
+    "amplitude": [
+      {
+        "what": "whole kit envelope peak",
+        "forearms": null,
+        "basis": "measured",
+        "window_s": [
+          74.55,
+          76.48
+        ],
+        "modulation_Hz": 5.6
+      },
+      {
+        "what": "both feet combined, supported by alternating beaters and soundtrack",
+        "forearms": null,
+        "basis": "estimated",
+        "strokes_s": 5.6,
+        "per_foot_s": 2.8
+      },
+      {
+        "what": "near heel peak-to-trough, projected in units of back-of-shoe height",
+        "forearms": null,
+        "basis": "estimated",
+        "window_s": [
+          72.07,
+          72.49
+        ],
+        "shoe_back_heights": [
+          0.8,
+          1.1
+        ]
+      }
+    ],
+    "angles": [],
+    "joint_share": null,
+    "body": [
+      {
+        "part": "ankle",
+        "observation": "Heel swings through a much larger vertical range than the front of the shoe. The trouser cuff also rises.",
+        "basis": "estimated"
+      },
+      {
+        "part": "knees and thighs",
+        "observation": null,
+        "basis": "estimated",
+        "lift_F": null
+      },
+      {
+        "part": "head and trunk",
+        "observation": "Small drift under the overhead camera while the arms maintain the snare and cymbal pattern.",
+        "basis": "estimated",
+        "window_s": [
+          72.49,
+          73.16
+        ]
+      }
+    ],
+    "gaze": [],
+    "variation": null,
+    "confidence": "medium",
+    "gaps": "No side knee angle, thigh lift or reliable heel clearance in cm. Perspective differs between feet. Audio pulse includes hands. The heel minimum is a visual marker and can lag impact.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": [
+        "stomping from a suspended toe",
+        "bobbing the head on every kick",
+        "driving both knees together on alternate hits"
+      ]
+    },
+    "id": "dk-r",
+    "animator_note": "The heels trade height. Keep the forefoot with the footboard. One heel crests while the opposite beater approaches the head. The upper body stays centered as the hands play across that rhythm."
+  },
+  {
+    "player": "drum kit",
+    "technique": "single-leg eighth-note drill, 90 BPM",
+    "sources": [
+      {
+        "video": "Double Bass Drum Workout | 90-200bpm | Beginner to Advanced",
+        "url": "https://www.youtube.com/watch?v=eEiOgevBwbI",
+        "from": "2:07.890",
+        "to": "2:08.300",
+        "fps": 30,
+        "view": "bare feet, from behind",
+        "forearm_px": null,
+        "basis": "measured"
+      }
+    ],
+    "events": [],
+    "amplitude": [
+      {
+        "what": "heel rise relative to projected length of foot",
+        "forearms": null,
+        "basis": "estimated",
+        "foot_lengths": [
+          0.2,
+          0.3
+        ]
+      },
+      {
+        "what": "one foot, from displayed exercise tempo and division",
+        "forearms": null,
+        "basis": "estimated",
+        "strokes_s": 3,
+        "combined_strokes_s": null
+      }
+    ],
+    "angles": [],
+    "joint_share": null,
+    "body": [
+      {
+        "part": "ankle",
+        "observation": "Heel lifts while the toes stay at the front of the board. The foot flattens near the upper reversal.",
+        "basis": "estimated"
+      }
+    ],
+    "gaze": [],
+    "variation": null,
+    "confidence": "low",
+    "gaps": "The opposite foot is parked in this drill. No information on simultaneous coordination, thighs or torso.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": [
+        "stomping from a suspended toe",
+        "bobbing the head on every kick",
+        "driving both knees together on alternate hits"
+      ]
+    },
+    "id": "dk-i",
+    "animator_note": "The heel rises well clear as the forefoot follows the board. This is useful for the geometry of one foot at the target cadence."
+  },
+  {
+    "player": "timpani",
+    "technique": "one-drum crescendo and diminuendo",
+    "sources": [
+      {
+        "video": "How to play Timpani Roll from Very Soft to Very Loud and Back to Soft; crescendo diminuendo",
+        "url": "https://www.youtube.com/watch?v=oNJeej93hYc",
+        "from": "2:05.510",
+        "to": "2:33.800",
+        "fps": 30,
+        "view": "front, playing on screen-right drum",
+        "forearm_px": null,
+        "basis": "measured"
+      }
+    ],
+    "events": [
+      {
+        "what": "both mallets visibly clear",
+        "at_s": 151.46,
+        "anchor_s": 151.23,
+        "anchor": "last low pass before release",
+        "ms": 230,
+        "spread_ms": null,
+        "basis": "estimated"
+      },
+      {
+        "what": "fingers descending, clear of skin",
+        "at_s": 152.4,
+        "anchor_s": 151.23,
+        "anchor": "last low pass before release",
+        "ms": 1170,
+        "spread_ms": null,
+        "basis": "estimated"
+      },
+      {
+        "what": "fingers appear planted by this frame",
+        "at_s": 152.63,
+        "anchor_s": 151.23,
+        "anchor": "last low pass before release",
+        "ms": 1400,
+        "spread_ms": null,
+        "basis": "estimated"
+      }
+    ],
+    "amplitude": [
+      {
+        "what": "early short stroke, projected tip excursion",
+        "forearms": null,
+        "basis": "estimated",
+        "window_s": [
+          125.55,
+          125.95
+        ],
+        "felt_diameters": [
+          1,
+          2
+        ]
+      },
+      {
+        "what": "louder arc, projected tip excursion",
+        "forearms": null,
+        "basis": "estimated",
+        "window_s": [
+          130.95,
+          131.25
+        ],
+        "felt_diameters": [
+          8,
+          10
+        ]
+      },
+      {
+        "what": "quiet return, projected tip excursion",
+        "forearms": null,
+        "basis": "estimated",
+        "window_s": [
+          148.56,
+          148.8
+        ],
+        "felt_diameters": [
+          0.7,
+          1.2
+        ]
+      },
+      {
+        "what": "audio envelope peak, early",
+        "forearms": null,
+        "basis": "measured",
+        "window_s": [
+          126.45,
+          127.45
+        ],
+        "modulation_Hz": 9.6,
+        "rms_relative_dB": 0
+      },
+      {
+        "what": "audio envelope peak, louder",
+        "forearms": null,
+        "basis": "measured",
+        "window_s": [
+          130.45,
+          131.45
+        ],
+        "modulation_Hz": 9.9,
+        "rms_relative_dB": 11
+      },
+      {
+        "what": "combined roll, roughly three frame intervals between alternating tips",
+        "forearms": null,
+        "basis": "estimated",
+        "strokes_s": 10,
+        "per_hand_s": 5
+      }
+    ],
+    "angles": [],
+    "joint_share": null,
+    "body": [
+      {
+        "part": "left fingers",
+        "observation": "Extend below the shaft, touch near the rim and stay in place.",
+        "basis": "estimated",
+        "window_s": [
+          152.4,
+          153.8
+        ]
+      },
+      {
+        "part": "drum-to-drum turn",
+        "observation": null,
+        "basis": "estimated",
+        "angle_deg": null
+      }
+    ],
+    "gaze": [],
+    "variation": null,
+    "confidence": "medium",
+    "gaps": "Blur hides exact contacts. Heights use the felt diameter as a local ruler. Counting voice overlaps the sound. The cutoff delay describes this demonstration only. No transfer between drums.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": [
+        "bouncing both mallets together",
+        "stopping the roll by leaving the felt on the head",
+        "opening the grip and losing the mallet to mute"
+      ]
+    },
+    "id": "ti-r",
+    "animator_note": "Keep alternating near the same patch of skin. Open the arcs dramatically for the swell. After the release the player brings the left fingers down near the rim with the mallet still in the hand, its head pointing sideways above the skin."
+  },
+  {
+    "player": "glockenspiel",
+    "technique": "brass mallets, separate notes",
+    "sources": [
+      {
+        "video": "Glockenspiel Mallet Selection",
+        "url": "https://www.youtube.com/watch?v=Wkv41aVMbWw",
+        "from": "1:27.090",
+        "to": "1:29.610",
+        "fps": 30,
+        "view": "frontal before camera cut, scale from local mallet head",
+        "forearm_px": null,
+        "basis": "measured"
+      }
+    ],
+    "events": [
+      {
+        "what": "left tip hovering",
+        "at_s": 87.22,
+        "anchor_s": 87.36,
+        "anchor": "lowest visible frame",
+        "ms": -140,
+        "spread_ms": null,
+        "basis": "estimated"
+      },
+      {
+        "what": "left tip clear of bar",
+        "at_s": 87.42,
+        "anchor_s": 87.36,
+        "anchor": "lowest visible frame",
+        "ms": 60,
+        "spread_ms": null,
+        "basis": "estimated"
+      },
+      {
+        "what": "other tip descends as left travels",
+        "at_s": 87.62,
+        "anchor_s": 87.36,
+        "anchor": "lowest visible frame",
+        "ms": 260,
+        "spread_ms": null,
+        "basis": "estimated"
+      }
+    ],
+    "amplitude": [
+      {
+        "what": "left tip from hover to low frame",
+        "forearms": null,
+        "basis": "estimated",
+        "window_s": [
+          87.16,
+          87.36
+        ],
+        "head_diameters": [
+          5,
+          6
+        ],
+        "soft_cm": null,
+        "loud_cm": null,
+        "roll_strokes_s": null
+      }
+    ],
+    "angles": [],
+    "joint_share": null,
+    "body": [
+      {
+        "part": "damping hand",
+        "observation": null,
+        "basis": "estimated"
+      }
+    ],
+    "gaze": [],
+    "variation": null,
+    "confidence": "medium",
+    "gaps": "Only the frontal portion before the cut used for height. No matched soft and loud pair, roll or visible hand damping. Lowest sampled frame used as contact proxy, with motion blur.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": [
+        "parking a mallet on a ringing bar",
+        "moving both mallets as one unit",
+        "dragging the head across raised bars"
+      ]
+    },
+    "id": "gl-b",
+    "animator_note": "While the left mallet drops, the other is already lifting and finding the next bar. Let each head come clear promptly and move laterally above the bars."
+  },
+  {
+    "player": "electric bass",
+    "technique": "putting an attached strap over the head",
+    "sources": [
+      {
+        "video": "How to Strap On & Play While Standing | Bass Guitar",
+        "url": "https://www.youtube.com/watch?v=shgcS_e-pY4",
+        "from": "0:24.200",
+        "to": "0:30.120",
+        "fps": 30,
+        "view": "front, changing crop. Sampled at 24.2 s and from 26.12 s onward",
+        "forearm_px": null,
+        "basis": "measured"
+      }
+    ],
+    "events": [
+      {
+        "what": "previous instrument set down",
+        "at_s": null,
+        "anchor_s": 26.12,
+        "anchor": "rising strap at chin",
+        "ms": null,
+        "spread_ms": null,
+        "basis": "estimated"
+      },
+      {
+        "what": "bass lifted off stand",
+        "at_s": null,
+        "anchor_s": 26.12,
+        "anchor": "rising strap at chin",
+        "ms": null,
+        "spread_ms": null,
+        "basis": "estimated"
+      },
+      {
+        "what": "strap in hand, bass already supported",
+        "at_s": 24.2,
+        "anchor_s": 26.12,
+        "anchor": "rising strap at chin",
+        "ms": -1920,
+        "spread_ms": null,
+        "basis": "estimated"
+      },
+      {
+        "what": "strap at chin",
+        "at_s": 26.12,
+        "anchor_s": 26.12,
+        "anchor": "rising strap at chin",
+        "ms": 0,
+        "spread_ms": null,
+        "basis": "estimated"
+      },
+      {
+        "what": "elbow raised and loop widened",
+        "at_s": 26.95,
+        "anchor_s": 26.12,
+        "anchor": "rising strap at chin",
+        "ms": 830,
+        "spread_ms": null,
+        "basis": "estimated"
+      },
+      {
+        "what": "bass near chin, head ducks",
+        "at_s": 27.62,
+        "anchor_s": 26.12,
+        "anchor": "rising strap at chin",
+        "ms": 1500,
+        "spread_ms": null,
+        "basis": "estimated"
+      },
+      {
+        "what": "loop goes behind head",
+        "at_s": 28.12,
+        "anchor_s": 26.12,
+        "anchor": "rising strap at chin",
+        "ms": 2000,
+        "spread_ms": null,
+        "basis": "estimated"
+      },
+      {
+        "what": "strap seated on left shoulder",
+        "at_s": 28.92,
+        "anchor_s": 26.12,
+        "anchor": "rising strap at chin",
+        "ms": 2800,
+        "spread_ms": null,
+        "basis": "estimated"
+      },
+      {
+        "what": "right hand back on bass",
+        "at_s": 29.22,
+        "anchor_s": 26.12,
+        "anchor": "rising strap at chin",
+        "ms": 3100,
+        "spread_ms": null,
+        "basis": "estimated"
+      },
+      {
+        "what": "both hands secure and instrument settles",
+        "at_s": 29.52,
+        "anchor_s": 26.12,
+        "anchor": "rising strap at chin",
+        "ms": 3400,
+        "spread_ms": null,
+        "basis": "estimated"
+      },
+      {
+        "what": "first note",
+        "at_s": null,
+        "anchor_s": 26.12,
+        "anchor": "rising strap at chin",
+        "ms": null,
+        "spread_ms": null,
+        "basis": "estimated"
+      }
+    ],
+    "amplitude": [],
+    "angles": [],
+    "joint_share": null,
+    "body": [
+      {
+        "part": "head",
+        "observation": "Tips down and toward the opening while the right elbow passes overhead.",
+        "basis": "estimated"
+      },
+      {
+        "part": "support hand",
+        "observation": "At neck heel before and after the crop. Instrument rises toward the chin and settles against torso.",
+        "basis": "estimated"
+      }
+    ],
+    "gaze": [],
+    "variation": null,
+    "confidence": "medium",
+    "gaps": "Instructional pace, camera reframes around the shoulder transfer. Times are visible landmarks. No stand retrieval, putting down a previous instrument, walking, or first note.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": [
+        "letting go before the strap bears weight",
+        "passing the strap through the face",
+        "holding the instrument rigidly at playing height throughout"
+      ]
+    },
+    "id": "sw-s",
+    "animator_note": "Start with the bass in hand. Support the neck joint with the left hand and take the strap up with the right. Raise the body as the head tips under. Let the bass drop onto the shoulder before the plucking hand returns."
+  },
+  {
+    "player": "glockenspiel",
+    "technique": "collect a pair of mallets from adjacent tray",
+    "sources": [
+      {
+        "video": "Glockenspiel Mallet Selection",
+        "url": "https://www.youtube.com/watch?v=Wkv41aVMbWw",
+        "from": "1:24.610",
+        "to": "1:27.430",
+        "fps": 30,
+        "view": "tray at screen left, front",
+        "forearm_px": null,
+        "basis": "measured"
+      }
+    ],
+    "events": [
+      {
+        "what": "previous pair down",
+        "at_s": null,
+        "anchor_s": 84.94,
+        "anchor": "hand at tray",
+        "ms": null,
+        "spread_ms": null,
+        "basis": "estimated"
+      },
+      {
+        "what": "hand above tray",
+        "at_s": 84.61,
+        "anchor_s": 84.94,
+        "anchor": "hand at tray",
+        "ms": -330,
+        "spread_ms": null,
+        "basis": "estimated"
+      },
+      {
+        "what": "pair clear of tray",
+        "at_s": 85.28,
+        "anchor_s": 84.94,
+        "anchor": "hand at tray",
+        "ms": 340,
+        "spread_ms": null,
+        "basis": "estimated"
+      },
+      {
+        "what": "hands meet around shafts",
+        "at_s": 85.94,
+        "anchor_s": 84.94,
+        "anchor": "hand at tray",
+        "ms": 1000,
+        "spread_ms": null,
+        "basis": "estimated"
+      },
+      {
+        "what": "separate grips visible by",
+        "at_s": 86.61,
+        "anchor_s": 84.94,
+        "anchor": "hand at tray",
+        "ms": 1670,
+        "spread_ms": null,
+        "basis": "estimated"
+      },
+      {
+        "what": "over bars",
+        "at_s": 87.09,
+        "anchor_s": 84.94,
+        "anchor": "hand at tray",
+        "ms": 2150,
+        "spread_ms": null,
+        "basis": "estimated"
+      },
+      {
+        "what": "first observed left low frame",
+        "at_s": 87.36,
+        "anchor_s": 84.94,
+        "anchor": "hand at tray",
+        "ms": 2420,
+        "spread_ms": null,
+        "basis": "estimated"
+      }
+    ],
+    "amplitude": [],
+    "angles": [],
+    "joint_share": null,
+    "body": [
+      {
+        "part": "torso",
+        "observation": "Rotates away from the tray as the pair comes together in front of the waist.",
+        "basis": "estimated"
+      }
+    ],
+    "gaze": [],
+    "variation": null,
+    "confidence": "medium",
+    "gaps": "Hand already reaching when sampled. The previous pair going down is off camera. This is an implement change within a station. No instrument exchange or walking time.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": [
+        "reaching both hands to the tray when one can carry the pair",
+        "letting sticks change hands without overlap",
+        "attacking while still facing the tray"
+      ]
+    },
+    "id": "sw-m",
+    "animator_note": "One hand picks up the pair. Bring them to the middle and transfer one to the waiting hand as the torso turns back toward the instrument. Separate the hands before taking aim."
+  }
+]

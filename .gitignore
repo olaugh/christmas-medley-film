@@ -1,0 +1,15 @@
+# everything the programs make: sound, characters, motion, frames, films
+build/
+__pycache__/
+*.pyc
+.DS_Store
+*.wav
+*.m4a
+*.mp4
+*.f32
+*.npy
+*.npz
+*.blend
+*.pkl
+*.png
+*.log

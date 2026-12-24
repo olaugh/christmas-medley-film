@@ -1,0 +1,42 @@
+I need character concept art for a 3D animated Christmas music film. Please generate the images, and save them as PNG files in:
+
+build/xmas-anim/concepts/
+
+The characters exist as a first 3D draft, and they need to be A LOT cuter. Look at these two pictures first:
+
+  concepts/current-draft-people.png    Santa and some elves
+  concepts/current-draft-rudolph.png   the red-nosed reindeer (the best of them, but he can be cuter too)
+
+What's wrong now: they look like small realistic adults. Long bodies, small eyes, adult noses and lips, stringy hair. Keep the ideas of the costumes and how different the elves are from one another. Change the proportions and the faces.
+
+
+THE LOOK
+
+- Cute like the best soft toys and modern animated features: big round head, small soft body, short legs, chubby hands.
+- Head about 40 % of the height for elves (2.5 heads tall), about a third for Santa, Mrs. Claus and the reindeer (3 heads tall).
+- Very big, wide-set eyes, placed at or below the middle of the face. Large pupils, bright highlights, friendly lids.
+- Tiny button noses for the elves; a round, rosy one for Santa. Small mouth with a warm smile. Full round cheeks with a blush. Almost no neck.
+- Simple shapes that read at a glance: hair, beards and eyebrows as a few thick soft clumps, not strands.
+- Rich, touchable materials: knit, felt, velvet, soft fur.
+- Original designs only. Nothing that resembles an existing film, TV or book character, above all not the known versions of the red-nosed reindeer. No text or names in the pictures.
+- They play instruments, so every hand has a thumb and four separate fingers (short and chubby is fine), and the arms are long enough to hold a guitar and reach along its neck.
+
+
+THE PICTURES, most important first
+
+1. lineup.png - everyone below side by side, same scale, same style, front view, so we can judge the family as a whole: Santa, Mrs. Claus, the red-nosed reindeer, a second reindeer, and four elves.
+2. For each of these, a model sheet: front, three-quarter and exact side view, standing, arms held away from the body at about 45 degrees, relaxed face, plain light grey background, no perspective distortion, the same size and foot line in all three views. Below them, a close-up of the face.
+     sheet-elf-girl.png     dark brown skin, two big hair puffs, yellow and white striped jumper, teal dungarees, red boots
+     sheet-elf-boy.png      ginger hair, freckles, red pointed hat with a bell, green waistcoat, striped socks
+     sheet-santa.png        he conducts: red waistcoat, rolled white sleeves, round belly, big soft beard, half-moon glasses, fur-trimmed hat
+     sheet-mrs-claus.png    she plays electric guitar: silver hair in a bun, sixties, warm and a bit rock and roll, festive outfit with free arms
+     sheet-rudolph.png      lead guitarist: young, cheeky, glowing round red nose, small antlers with fairy lights, scarf, waistcoat
+     sheet-reindeer.png     a big gentle one, the drummer: different antlers, darker fur, knitted jumper
+     sheet-elf-old.png      an old elf with a huge white beard, round glasses and a tall red hat
+3. expressions.png - the elf girl and the red-nosed reindeer, each with: happy, singing "ah", singing "oo", eyes closed in the music, surprised, concentrating.
+
+If you can make only some of these, do the lineup, the elf girl, Santa and the reindeer first. I'd like to see the lineup before you do the rest.
+
+Then write concepts/measurements.json, measured from your own sheets, for each character, as fractions of the total height without hat and antlers: head height and width, eye diameter, distance between the eye centres, height of the eyes within the head, nose size, mouth width, shoulder width, belly width, arm length from shoulder to wrist, hand length, leg length, foot length. 3D modellers will build from these numbers.
+
+Please write only into the concepts folder. Other sessions are working in the rest of the project.

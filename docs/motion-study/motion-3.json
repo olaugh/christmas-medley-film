@@ -1,0 +1,1023 @@
+[
+  {
+    "id": "audit-elf",
+    "player": "elf",
+    "technique": "soft phrase",
+    "sources": [
+      {
+        "video": "ours-elf-104.0s.mp4",
+        "path": "build/xmas-anim/astra-singing/ours-elf-104.0s.mp4",
+        "from": "0:00",
+        "to": "0:06.600",
+        "fps": 30,
+        "view": "face and body"
+      },
+      {
+        "video": "eClip Arts Unit Virtual Choral Warm Ups: Vowel Production",
+        "url": "https://www.youtube.com/watch?v=vlQebEJdRC4&t=147",
+        "from": "2:27.720",
+        "to": "2:32.600",
+        "fps": 25,
+        "view": "front"
+      },
+      {
+        "video": "Messa di voce exercise 27",
+        "url": "https://www.youtube.com/watch?v=72Q1-fAj1y4&t=39",
+        "from": "0:38.640",
+        "to": "0:47.300",
+        "fps": 30,
+        "view": "front, vocal teacher"
+      }
+    ],
+    "events": [],
+    "amplitude": [],
+    "angles": [],
+    "joint_share": null,
+    "body": [
+      {
+        "part": "mouth",
+        "observation": "Frames 0–89 (0–2.97 s) show a broad, lifted grin while score progresses oh to ah. Rounded start is not distinct.",
+        "basis": "estimated",
+        "frames": [
+          0,
+          89
+        ]
+      },
+      {
+        "part": "mouth",
+        "observation": "Frames 90–127 (3.0–4.23 s) diminish toward a narrow slit, then 128–140 reopen. This shows some variation, but corners remain up.",
+        "basis": "estimated",
+        "frames": [
+          90,
+          140
+        ]
+      },
+      {
+        "part": "eyes",
+        "observation": "Actual blinks are present at frames 50–53, 100–104 and 170–174. Gaze otherwise appears fixed.",
+        "basis": "estimated",
+        "frames": [
+          50,
+          53,
+          100,
+          104,
+          170,
+          174
+        ]
+      },
+      {
+        "part": "body",
+        "observation": "Hands remain clasped at the belly and torso remains near the same posture. No obvious preparatory breath is discernible.",
+        "basis": "estimated",
+        "frames": [
+          0,
+          197
+        ]
+      }
+    ],
+    "gaze": [],
+    "variation": null,
+    "confidence": "low",
+    "gaps": "No rest pose in video, so width relative to truly closed mouth is unknown. Score times are reference times, not independently extracted audio onsets.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": []
+    },
+    "animator_note": "Control corner height, roundness and aperture independently. Prepare the vowel before the note, but keep soft passages small and neutral.",
+    "proposed_visemes": {
+      "oo": {
+        "width_over_closed_width": 0.62,
+        "inner_opening_over_head_height": 0.018,
+        "basis": "estimated",
+        "source_ids": [
+          "ref-vowels",
+          "ref-human"
+        ],
+        "note": "Art-directed starting target, not a measurement of the reference or the existing rig."
+      },
+      "oh": {
+        "width_over_closed_width": 0.72,
+        "inner_opening_over_head_height": 0.035,
+        "basis": "estimated",
+        "source_ids": [
+          "ref-vowels",
+          "ref-human"
+        ],
+        "note": "Art-directed starting target, not a measurement of the reference or the existing rig."
+      },
+      "ah": {
+        "width_over_closed_width": 0.9,
+        "inner_opening_over_head_height": 0.065,
+        "basis": "estimated",
+        "source_ids": [
+          "ref-vowels",
+          "ref-human"
+        ],
+        "note": "Art-directed starting target, not a measurement of the reference or the existing rig."
+      },
+      "eh": {
+        "width_over_closed_width": 0.87,
+        "inner_opening_over_head_height": 0.036,
+        "basis": "estimated",
+        "source_ids": [
+          "ref-vowels",
+          "ref-human"
+        ],
+        "note": "Art-directed starting target, not a measurement of the reference or the existing rig."
+      },
+      "ee": {
+        "width_over_closed_width": 0.94,
+        "inner_opening_over_head_height": 0.022,
+        "basis": "estimated",
+        "source_ids": [
+          "ref-vowels",
+          "ref-human"
+        ],
+        "note": "Art-directed starting target, not a measurement of the reference or the existing rig."
+      },
+      "g": {
+        "width_over_closed_width": 0.72,
+        "inner_opening_over_head_height": 0.012,
+        "basis": "estimated",
+        "source_ids": [
+          "ref-vowels",
+          "ref-human"
+        ],
+        "note": "Art-directed starting target, not a measurement of the reference or the existing rig."
+      },
+      "r": {
+        "width_over_closed_width": 0.7,
+        "inner_opening_over_head_height": 0.016,
+        "basis": "estimated",
+        "source_ids": [
+          "ref-vowels",
+          "ref-human"
+        ],
+        "note": "Art-directed starting target, not a measurement of the reference or the existing rig."
+      },
+      "l": {
+        "width_over_closed_width": 0.8,
+        "inner_opening_over_head_height": 0.017,
+        "basis": "estimated",
+        "source_ids": [
+          "ref-vowels",
+          "ref-human"
+        ],
+        "note": "Art-directed starting target, not a measurement of the reference or the existing rig."
+      },
+      "y": {
+        "width_over_closed_width": 0.78,
+        "inner_opening_over_head_height": 0.014,
+        "basis": "estimated",
+        "source_ids": [
+          "ref-vowels",
+          "ref-human"
+        ],
+        "note": "Art-directed starting target, not a measurement of the reference or the existing rig."
+      },
+      "n": {
+        "width_over_closed_width": 0.8,
+        "inner_opening_over_head_height": 0.015,
+        "basis": "estimated",
+        "source_ids": [
+          "ref-vowels",
+          "ref-human"
+        ],
+        "note": "Art-directed starting target, not a measurement of the reference or the existing rig."
+      },
+      "m": {
+        "width_over_closed_width": 0.82,
+        "inner_opening_over_head_height": 0.0,
+        "basis": "estimated",
+        "source_ids": [
+          "ref-vowels",
+          "ref-human"
+        ],
+        "note": "Art-directed starting target, not a measurement of the reference or the existing rig."
+      }
+    },
+    "worked_curves": [
+      {
+        "player": "elf",
+        "section": "fast",
+        "basis": "estimated",
+        "source_ids": [
+          "ref-vowels",
+          "ref-human"
+        ],
+        "anchor_film_s": 62.4545,
+        "keys": [
+          {
+            "film_s": 62.4545,
+            "relative_s": 0.0,
+            "vowel": "oh",
+            "width_over_closed_width": 0.72,
+            "opening_over_head_height": 0.035,
+            "jaw_open_degrees": 4.3,
+            "head_tilt_deg": -2,
+            "brow_raise_0_1": 0.16,
+            "lid_closure_0_1": 0.14,
+            "chest_expansion_0_1": 0.65
+          },
+          {
+            "film_s": 63.1364,
+            "relative_s": 0.6819,
+            "vowel": "ee",
+            "width_over_closed_width": 0.94,
+            "opening_over_head_height": 0.022,
+            "jaw_open_degrees": 2.7,
+            "head_tilt_deg": 0,
+            "brow_raise_0_1": 0.19,
+            "lid_closure_0_1": 0.14,
+            "chest_expansion_0_1": 0.58
+          },
+          {
+            "film_s": 63.4773,
+            "relative_s": 1.0228,
+            "vowel": "ah",
+            "width_over_closed_width": 0.9,
+            "opening_over_head_height": 0.065,
+            "jaw_open_degrees": 8.0,
+            "head_tilt_deg": 2,
+            "brow_raise_0_1": 0.16,
+            "lid_closure_0_1": 0.14,
+            "chest_expansion_0_1": 0.51
+          },
+          {
+            "film_s": 64.5,
+            "relative_s": 2.0455,
+            "vowel": "ah",
+            "width_over_closed_width": 0.9,
+            "opening_over_head_height": 0.065,
+            "jaw_open_degrees": 8.0,
+            "head_tilt_deg": 1,
+            "brow_raise_0_1": 0.19,
+            "lid_closure_0_1": 0.14,
+            "chest_expansion_0_1": 0.44
+          },
+          {
+            "film_s": 65.1818,
+            "relative_s": 2.7273,
+            "vowel": "eh",
+            "width_over_closed_width": 0.87,
+            "opening_over_head_height": 0.036,
+            "jaw_open_degrees": 4.4,
+            "head_tilt_deg": -1,
+            "brow_raise_0_1": 0.16,
+            "lid_closure_0_1": 0.14,
+            "chest_expansion_0_1": 0.37
+          },
+          {
+            "film_s": 65.5227,
+            "relative_s": 3.0682,
+            "vowel": "oo",
+            "width_over_closed_width": 0.62,
+            "opening_over_head_height": 0.018,
+            "jaw_open_degrees": 2.2,
+            "head_tilt_deg": 1,
+            "brow_raise_0_1": 0.19,
+            "lid_closure_0_1": 0.14,
+            "chest_expansion_0_1": 0.3
+          },
+          {
+            "film_s": 65.8636,
+            "relative_s": 3.4091,
+            "vowel": "ah",
+            "width_over_closed_width": 0.9,
+            "opening_over_head_height": 0.065,
+            "jaw_open_degrees": 8.0,
+            "head_tilt_deg": 0,
+            "brow_raise_0_1": 0.16,
+            "lid_closure_0_1": 0.14,
+            "chest_expansion_0_1": 0.23
+          }
+        ],
+        "note": "Proposed absolute-time targets for the current score. Interpolate smoothly. They are not traced or rig-calibrated. Preparation and breaths require separate keys."
+      },
+      {
+        "player": "elf",
+        "section": "soft",
+        "basis": "estimated",
+        "source_ids": [
+          "ref-vowels",
+          "ref-human"
+        ],
+        "anchor_film_s": 101.8052,
+        "keys": [
+          {
+            "film_s": 101.8052,
+            "relative_s": 0.0,
+            "vowel": "oo",
+            "width_over_closed_width": 0.62,
+            "opening_over_head_height": 0.0126,
+            "jaw_open_degrees": 1.0,
+            "head_tilt_deg": -1,
+            "brow_raise_0_1": 0.07,
+            "lid_closure_0_1": 0.28,
+            "chest_expansion_0_1": 0.65
+          },
+          {
+            "film_s": 102.9,
+            "relative_s": 1.0948,
+            "vowel": "oh",
+            "width_over_closed_width": 0.72,
+            "opening_over_head_height": 0.0245,
+            "jaw_open_degrees": 1.9,
+            "head_tilt_deg": -0.5,
+            "brow_raise_0_1": 0.1,
+            "lid_closure_0_1": 0.28,
+            "chest_expansion_0_1": 0.58
+          },
+          {
+            "film_s": 103.9481,
+            "relative_s": 2.1429,
+            "vowel": "oh",
+            "width_over_closed_width": 0.72,
+            "opening_over_head_height": 0.0245,
+            "jaw_open_degrees": 1.9,
+            "head_tilt_deg": 0,
+            "brow_raise_0_1": 0.07,
+            "lid_closure_0_1": 0.28,
+            "chest_expansion_0_1": 0.51
+          },
+          {
+            "film_s": 105.0,
+            "relative_s": 3.1948,
+            "vowel": "ah",
+            "width_over_closed_width": 0.9,
+            "opening_over_head_height": 0.0455,
+            "jaw_open_degrees": 3.5,
+            "head_tilt_deg": 1,
+            "brow_raise_0_1": 0.1,
+            "lid_closure_0_1": 0.28,
+            "chest_expansion_0_1": 0.44
+          },
+          {
+            "film_s": 106.0909,
+            "relative_s": 4.2857,
+            "vowel": "ah",
+            "width_over_closed_width": 0.9,
+            "opening_over_head_height": 0.0455,
+            "jaw_open_degrees": 3.5,
+            "head_tilt_deg": 0.5,
+            "brow_raise_0_1": 0.07,
+            "lid_closure_0_1": 0.28,
+            "chest_expansion_0_1": 0.37
+          },
+          {
+            "film_s": 107.2,
+            "relative_s": 5.3948,
+            "vowel": "oo",
+            "width_over_closed_width": 0.62,
+            "opening_over_head_height": 0.0126,
+            "jaw_open_degrees": 1.0,
+            "head_tilt_deg": 0,
+            "brow_raise_0_1": 0.1,
+            "lid_closure_0_1": 0.28,
+            "chest_expansion_0_1": 0.3
+          },
+          {
+            "film_s": 108.2338,
+            "relative_s": 6.4286,
+            "vowel": "eh",
+            "width_over_closed_width": 0.87,
+            "opening_over_head_height": 0.0252,
+            "jaw_open_degrees": 1.9,
+            "head_tilt_deg": -0.5,
+            "brow_raise_0_1": 0.07,
+            "lid_closure_0_1": 0.28,
+            "chest_expansion_0_1": 0.23
+          },
+          {
+            "film_s": 109.3,
+            "relative_s": 7.4948,
+            "vowel": "ee",
+            "width_over_closed_width": 0.94,
+            "opening_over_head_height": 0.0154,
+            "jaw_open_degrees": 1.2,
+            "head_tilt_deg": 0,
+            "brow_raise_0_1": 0.1,
+            "lid_closure_0_1": 0.28,
+            "chest_expansion_0_1": 0.16
+          }
+        ],
+        "note": "Proposed absolute-time targets for the current score. Interpolate smoothly. They are not traced or rig-calibrated. Preparation and breaths require separate keys."
+      }
+    ],
+    "proposal_notes": {
+      "basis": "estimated",
+      "timing": "For each sung score event place preparation at -0.10 to -0.04 s relative to t as an initial artistic test, not a measured breath. Preserve audio timing.",
+      "eyes": "lid closure 0 open, 1 shut",
+      "chest": "0–1 normalized conceptual values, not rig units",
+      "missing": "Consonant dimensions, jaw angle and breath timing not independently measured. Closed mouth width is unavailable in the clips. No source implies universal values."
+    }
+  },
+  {
+    "id": "audit-rfast",
+    "player": "reindeer",
+    "technique": "fast singing",
+    "sources": [
+      {
+        "video": "ours-reindeer-smaller-63.4s.mp4",
+        "path": "build/xmas-anim/astra-singing/ours-reindeer-smaller-63.4s.mp4",
+        "from": "0:00",
+        "to": "0:04.000",
+        "fps": 30,
+        "view": "face and side"
+      },
+      {
+        "video": "Donkey Sings! | Shrek Vlogs",
+        "url": "https://www.youtube.com/watch?v=210gFi-K5-8&t=44",
+        "from": "0:44",
+        "to": "0:45.8",
+        "fps": null,
+        "view": "oblique muzzle close view"
+      }
+    ],
+    "events": [],
+    "amplitude": [],
+    "angles": [],
+    "joint_share": null,
+    "body": [
+      {
+        "part": "mouth",
+        "observation": "Frames 0–60 remain a broad upturned arc under the muzzle. Repeated o, i, a share the same smile silhouette.",
+        "basis": "estimated",
+        "frames": [
+          0,
+          60
+        ]
+      },
+      {
+        "part": "mouth",
+        "observation": "Frames 64–73 become a shallow slit around the written u, but remain nearly full-width rather than rounding.",
+        "basis": "estimated",
+        "frames": [
+          64,
+          73
+        ]
+      },
+      {
+        "part": "eyes",
+        "observation": "Frames 25–31 form an actual blink. Between blinks eyes remain wide, brows high.",
+        "basis": "estimated",
+        "frames": [
+          25,
+          31
+        ]
+      },
+      {
+        "part": "body",
+        "observation": "Feet planted, hands clasped and shoulder line changes little throughout the four seconds.",
+        "basis": "estimated",
+        "frames": [
+          0,
+          119
+        ]
+      }
+    ],
+    "gaze": [],
+    "variation": null,
+    "confidence": "low",
+    "gaps": "No true closed mouth reference, 3D geometry or rig channels. Video source is an expressive solo, not an anatomical template.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": []
+    },
+    "animator_note": "Put the upper lip and nose on a coherent muzzle, and pivot the lower jaw below it. Make the outer corners and eyelids less permanently arched.",
+    "proposed_visemes": {
+      "oo": {
+        "width_over_closed_width": 0.55,
+        "inner_opening_over_head_height": 0.01,
+        "basis": "estimated",
+        "source_ids": [
+          "ref-vowels",
+          "ref-animal"
+        ],
+        "note": "Art-directed starting target, not a measurement of the reference or the existing rig."
+      },
+      "oh": {
+        "width_over_closed_width": 0.65,
+        "inner_opening_over_head_height": 0.02,
+        "basis": "estimated",
+        "source_ids": [
+          "ref-vowels",
+          "ref-animal"
+        ],
+        "note": "Art-directed starting target, not a measurement of the reference or the existing rig."
+      },
+      "ah": {
+        "width_over_closed_width": 0.8,
+        "inner_opening_over_head_height": 0.035,
+        "basis": "estimated",
+        "source_ids": [
+          "ref-vowels",
+          "ref-animal"
+        ],
+        "note": "Art-directed starting target, not a measurement of the reference or the existing rig."
+      },
+      "eh": {
+        "width_over_closed_width": 0.75,
+        "inner_opening_over_head_height": 0.022,
+        "basis": "estimated",
+        "source_ids": [
+          "ref-vowels",
+          "ref-animal"
+        ],
+        "note": "Art-directed starting target, not a measurement of the reference or the existing rig."
+      },
+      "ee": {
+        "width_over_closed_width": 0.82,
+        "inner_opening_over_head_height": 0.014,
+        "basis": "estimated",
+        "source_ids": [
+          "ref-vowels",
+          "ref-animal"
+        ],
+        "note": "Art-directed starting target, not a measurement of the reference or the existing rig."
+      },
+      "g": {
+        "width_over_closed_width": 0.68,
+        "inner_opening_over_head_height": 0.006,
+        "basis": "estimated",
+        "source_ids": [
+          "ref-vowels",
+          "ref-animal"
+        ],
+        "note": "Art-directed starting target, not a measurement of the reference or the existing rig."
+      },
+      "r": {
+        "width_over_closed_width": 0.62,
+        "inner_opening_over_head_height": 0.009,
+        "basis": "estimated",
+        "source_ids": [
+          "ref-vowels",
+          "ref-animal"
+        ],
+        "note": "Art-directed starting target, not a measurement of the reference or the existing rig."
+      },
+      "l": {
+        "width_over_closed_width": 0.72,
+        "inner_opening_over_head_height": 0.009,
+        "basis": "estimated",
+        "source_ids": [
+          "ref-vowels",
+          "ref-animal"
+        ],
+        "note": "Art-directed starting target, not a measurement of the reference or the existing rig."
+      },
+      "y": {
+        "width_over_closed_width": 0.68,
+        "inner_opening_over_head_height": 0.008,
+        "basis": "estimated",
+        "source_ids": [
+          "ref-vowels",
+          "ref-animal"
+        ],
+        "note": "Art-directed starting target, not a measurement of the reference or the existing rig."
+      },
+      "n": {
+        "width_over_closed_width": 0.73,
+        "inner_opening_over_head_height": 0.008,
+        "basis": "estimated",
+        "source_ids": [
+          "ref-vowels",
+          "ref-animal"
+        ],
+        "note": "Art-directed starting target, not a measurement of the reference or the existing rig."
+      },
+      "m": {
+        "width_over_closed_width": 0.75,
+        "inner_opening_over_head_height": 0.0,
+        "basis": "estimated",
+        "source_ids": [
+          "ref-vowels",
+          "ref-animal"
+        ],
+        "note": "Art-directed starting target, not a measurement of the reference or the existing rig."
+      }
+    },
+    "worked_curves": [
+      {
+        "player": "reindeer",
+        "section": "fast",
+        "basis": "estimated",
+        "source_ids": [
+          "ref-vowels",
+          "ref-animal"
+        ],
+        "anchor_film_s": 62.4545,
+        "keys": [
+          {
+            "film_s": 62.4545,
+            "relative_s": 0.0,
+            "vowel": "oh",
+            "width_over_closed_width": 0.65,
+            "opening_over_head_height": 0.02,
+            "jaw_open_degrees": 4.6,
+            "head_tilt_deg": -2,
+            "brow_raise_0_1": 0.16,
+            "lid_closure_0_1": 0.14,
+            "chest_expansion_0_1": 0.65
+          },
+          {
+            "film_s": 63.1364,
+            "relative_s": 0.6819,
+            "vowel": "ee",
+            "width_over_closed_width": 0.82,
+            "opening_over_head_height": 0.014,
+            "jaw_open_degrees": 3.2,
+            "head_tilt_deg": 0,
+            "brow_raise_0_1": 0.19,
+            "lid_closure_0_1": 0.14,
+            "chest_expansion_0_1": 0.58
+          },
+          {
+            "film_s": 63.4773,
+            "relative_s": 1.0228,
+            "vowel": "ah",
+            "width_over_closed_width": 0.8,
+            "opening_over_head_height": 0.035,
+            "jaw_open_degrees": 8.0,
+            "head_tilt_deg": 2,
+            "brow_raise_0_1": 0.16,
+            "lid_closure_0_1": 0.14,
+            "chest_expansion_0_1": 0.51
+          },
+          {
+            "film_s": 64.5,
+            "relative_s": 2.0455,
+            "vowel": "ah",
+            "width_over_closed_width": 0.8,
+            "opening_over_head_height": 0.035,
+            "jaw_open_degrees": 8.0,
+            "head_tilt_deg": 1,
+            "brow_raise_0_1": 0.19,
+            "lid_closure_0_1": 0.14,
+            "chest_expansion_0_1": 0.44
+          },
+          {
+            "film_s": 65.1818,
+            "relative_s": 2.7273,
+            "vowel": "eh",
+            "width_over_closed_width": 0.75,
+            "opening_over_head_height": 0.022,
+            "jaw_open_degrees": 5.0,
+            "head_tilt_deg": -1,
+            "brow_raise_0_1": 0.16,
+            "lid_closure_0_1": 0.14,
+            "chest_expansion_0_1": 0.37
+          },
+          {
+            "film_s": 65.5227,
+            "relative_s": 3.0682,
+            "vowel": "oo",
+            "width_over_closed_width": 0.55,
+            "opening_over_head_height": 0.01,
+            "jaw_open_degrees": 2.3,
+            "head_tilt_deg": 1,
+            "brow_raise_0_1": 0.19,
+            "lid_closure_0_1": 0.14,
+            "chest_expansion_0_1": 0.3
+          },
+          {
+            "film_s": 65.8636,
+            "relative_s": 3.4091,
+            "vowel": "ah",
+            "width_over_closed_width": 0.8,
+            "opening_over_head_height": 0.035,
+            "jaw_open_degrees": 8.0,
+            "head_tilt_deg": 0,
+            "brow_raise_0_1": 0.16,
+            "lid_closure_0_1": 0.14,
+            "chest_expansion_0_1": 0.23
+          }
+        ],
+        "note": "Proposed absolute-time targets for the current score. Interpolate smoothly. They are not traced or rig-calibrated. Preparation and breaths require separate keys."
+      },
+      {
+        "player": "reindeer",
+        "section": "soft",
+        "basis": "estimated",
+        "source_ids": [
+          "ref-vowels",
+          "ref-animal"
+        ],
+        "anchor_film_s": 101.8052,
+        "keys": [
+          {
+            "film_s": 101.8052,
+            "relative_s": 0.0,
+            "vowel": "oo",
+            "width_over_closed_width": 0.55,
+            "opening_over_head_height": 0.007,
+            "jaw_open_degrees": 1.0,
+            "head_tilt_deg": -1,
+            "brow_raise_0_1": 0.07,
+            "lid_closure_0_1": 0.28,
+            "chest_expansion_0_1": 0.65
+          },
+          {
+            "film_s": 102.9,
+            "relative_s": 1.0948,
+            "vowel": "oh",
+            "width_over_closed_width": 0.65,
+            "opening_over_head_height": 0.014,
+            "jaw_open_degrees": 2.0,
+            "head_tilt_deg": -0.5,
+            "brow_raise_0_1": 0.1,
+            "lid_closure_0_1": 0.28,
+            "chest_expansion_0_1": 0.58
+          },
+          {
+            "film_s": 103.9481,
+            "relative_s": 2.1429,
+            "vowel": "oh",
+            "width_over_closed_width": 0.65,
+            "opening_over_head_height": 0.014,
+            "jaw_open_degrees": 2.0,
+            "head_tilt_deg": 0,
+            "brow_raise_0_1": 0.07,
+            "lid_closure_0_1": 0.28,
+            "chest_expansion_0_1": 0.51
+          },
+          {
+            "film_s": 105.0,
+            "relative_s": 3.1948,
+            "vowel": "ah",
+            "width_over_closed_width": 0.8,
+            "opening_over_head_height": 0.0245,
+            "jaw_open_degrees": 3.5,
+            "head_tilt_deg": 1,
+            "brow_raise_0_1": 0.1,
+            "lid_closure_0_1": 0.28,
+            "chest_expansion_0_1": 0.44
+          },
+          {
+            "film_s": 106.0909,
+            "relative_s": 4.2857,
+            "vowel": "ah",
+            "width_over_closed_width": 0.8,
+            "opening_over_head_height": 0.0245,
+            "jaw_open_degrees": 3.5,
+            "head_tilt_deg": 0.5,
+            "brow_raise_0_1": 0.07,
+            "lid_closure_0_1": 0.28,
+            "chest_expansion_0_1": 0.37
+          },
+          {
+            "film_s": 107.2,
+            "relative_s": 5.3948,
+            "vowel": "oo",
+            "width_over_closed_width": 0.55,
+            "opening_over_head_height": 0.007,
+            "jaw_open_degrees": 1.0,
+            "head_tilt_deg": 0,
+            "brow_raise_0_1": 0.1,
+            "lid_closure_0_1": 0.28,
+            "chest_expansion_0_1": 0.3
+          },
+          {
+            "film_s": 108.2338,
+            "relative_s": 6.4286,
+            "vowel": "eh",
+            "width_over_closed_width": 0.75,
+            "opening_over_head_height": 0.0154,
+            "jaw_open_degrees": 2.2,
+            "head_tilt_deg": -0.5,
+            "brow_raise_0_1": 0.07,
+            "lid_closure_0_1": 0.28,
+            "chest_expansion_0_1": 0.23
+          },
+          {
+            "film_s": 109.3,
+            "relative_s": 7.4948,
+            "vowel": "ee",
+            "width_over_closed_width": 0.82,
+            "opening_over_head_height": 0.0098,
+            "jaw_open_degrees": 1.4,
+            "head_tilt_deg": 0,
+            "brow_raise_0_1": 0.1,
+            "lid_closure_0_1": 0.28,
+            "chest_expansion_0_1": 0.16
+          }
+        ],
+        "note": "Proposed absolute-time targets for the current score. Interpolate smoothly. They are not traced or rig-calibrated. Preparation and breaths require separate keys."
+      }
+    ],
+    "proposal_notes": {
+      "basis": "estimated",
+      "timing": "For each sung score event place preparation at -0.10 to -0.04 s relative to t as an initial artistic test, not a measured breath. Preserve audio timing.",
+      "eyes": "lid closure 0 open, 1 shut",
+      "chest": "0–1 normalized conceptual values, not rig units",
+      "missing": "Consonant dimensions, jaw angle and breath timing not independently measured. Closed mouth width is unavailable in the clips. No source implies universal values."
+    }
+  },
+  {
+    "id": "audit-rsoft",
+    "player": "reindeer",
+    "technique": "soft singing",
+    "sources": [
+      {
+        "video": "ours-reindeer-smaller-104.0s.mp4",
+        "path": "build/xmas-anim/astra-singing/ours-reindeer-smaller-104.0s.mp4",
+        "from": "0:00",
+        "to": "0:06.600",
+        "fps": 30,
+        "view": "front and side, body"
+      },
+      {
+        "video": "Messa di voce exercise 27",
+        "url": "https://www.youtube.com/watch?v=72Q1-fAj1y4&t=39",
+        "from": "0:38.640",
+        "to": "0:47.300",
+        "fps": 30,
+        "view": "front, vocal teacher"
+      }
+    ],
+    "events": [],
+    "amplitude": [],
+    "angles": [],
+    "joint_share": null,
+    "body": [
+      {
+        "part": "mouth",
+        "observation": "Frames 0–59 span film 104–105.97 while oh evolves toward ah, yet the mouth stays a similar broad smile.",
+        "basis": "estimated",
+        "frames": [
+          0,
+          59
+        ]
+      },
+      {
+        "part": "eyes",
+        "observation": "The eyes actually close at frames 48–51, 125–127 and 189–191.",
+        "basis": "estimated",
+        "frames": [
+          48,
+          51,
+          125,
+          127,
+          189,
+          191
+        ]
+      },
+      {
+        "part": "body",
+        "observation": "Arms and upper body remain settled with small head changes. Breathing is not readable at this view.",
+        "basis": "estimated",
+        "frames": [
+          0,
+          197
+        ]
+      }
+    ],
+    "gaze": [],
+    "variation": null,
+    "confidence": "low",
+    "gaps": "The view is more distant than the loud preview. Score and facial actions are compared by nominal film time only.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": []
+    },
+    "animator_note": "Avoid an always-upturned full muzzle cut. Reduce and round the aperture while leaving visible soft expression in brows and lids."
+  },
+  {
+    "id": "ref-animal",
+    "player": "animated animal",
+    "technique": "muzzle and eyes",
+    "sources": [
+      {
+        "video": "Donkey Sings! | Shrek Vlogs",
+        "url": "https://www.youtube.com/watch?v=210gFi-K5-8&t=44",
+        "from": "0:44",
+        "to": "0:45.8",
+        "fps": null,
+        "view": "oblique muzzle close view"
+      }
+    ],
+    "events": [],
+    "amplitude": [],
+    "angles": [],
+    "joint_share": null,
+    "body": [
+      {
+        "part": "jaw",
+        "observation": "Muzzle remains broad while the lower jaw visibly descends and returns.",
+        "basis": "estimated",
+        "time_s": [
+          44.0,
+          45.8
+        ]
+      },
+      {
+        "part": "eyes",
+        "observation": "Upper lids narrow and briefly shut as the gaze shifts sideways.",
+        "basis": "estimated",
+        "time_s": [
+          44.0,
+          45.8
+        ]
+      }
+    ],
+    "gaze": [],
+    "variation": null,
+    "confidence": "low",
+    "gaps": "One short oblique solo example. Occlusion, changing head angle and exaggerated expression prevent a reliable normalized mouth or per-syllable count.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": []
+    },
+    "animator_note": "Observe the lower jaw changing beneath the muzzle and eyes narrowing or closing as the head changes angle. Adapt only the principle."
+  },
+  {
+    "id": "ref-human",
+    "player": "animated human",
+    "technique": "body-led singing",
+    "sources": [
+      {
+        "video": "Do You Want to Build a Snowman? | Frozen",
+        "url": "https://www.youtube.com/watch?v=a5xhiV6viKI&t=30",
+        "from": "0:30",
+        "to": "0:50",
+        "fps": null,
+        "view": "child at door"
+      }
+    ],
+    "events": [],
+    "amplitude": [],
+    "angles": [],
+    "joint_share": null,
+    "body": [
+      {
+        "part": "head",
+        "observation": "The child directs attention to the door with hand and body involved.",
+        "basis": "estimated",
+        "time_s": [
+          30,
+          40
+        ]
+      }
+    ],
+    "gaze": [],
+    "variation": null,
+    "confidence": "low",
+    "gaps": "Viewed moments around 30–50 s. Face and lips often small or turned away. No vowel-specific proportions.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": []
+    },
+    "animator_note": "Let the gaze and head have a goal, with the mouth following vowel shape and phrase emphasis."
+  },
+  {
+    "id": "ref-vowels",
+    "player": "real singing",
+    "technique": "connected vowels",
+    "sources": [
+      {
+        "video": "eClip Arts Unit Virtual Choral Warm Ups: Vowel Production",
+        "url": "https://www.youtube.com/watch?v=vlQebEJdRC4&t=147",
+        "from": "2:27.720",
+        "to": "2:32.600",
+        "fps": 25,
+        "view": "front"
+      },
+      {
+        "video": "Messa di voce exercise 27",
+        "url": "https://www.youtube.com/watch?v=72Q1-fAj1y4&t=39",
+        "from": "0:38.640",
+        "to": "0:47.300",
+        "fps": 30,
+        "view": "front, vocal teacher"
+      },
+      {
+        "video": "MULTIVOX C1_30042025_S2_EJERCICIO33_P6_S5",
+        "url": "https://zenodo.org/records/17058101",
+        "from": "0:00",
+        "to": "0:02.040",
+        "fps": 29.97,
+        "view": "two ensemble singers"
+      }
+    ],
+    "events": [],
+    "amplitude": [],
+    "angles": [],
+    "joint_share": null,
+    "body": [
+      {
+        "part": "vowels",
+        "observation": "See ch-v and ch-h in motion-2.json for the actual measured and estimated quantities.",
+        "basis": "measured"
+      }
+    ],
+    "gaze": [],
+    "variation": null,
+    "confidence": "low",
+    "gaps": "The second study has image ratios and source times. No measured jaw rotation, individual breath onset, ensemble staggering or per-viseme consonant measurements.",
+    "avoid": {
+      "basis": "general knowledge",
+      "items": []
+    },
+    "animator_note": "Round oo, broaden ah and narrow the vertical ee opening. Keep the high vowel open during a fade."
+  }
+]
