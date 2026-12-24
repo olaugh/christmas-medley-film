@@ -67,3 +67,7 @@ This has not been tried on a fresh machine.
 - Music symbols in the overlay: outlines from [Leland](https://github.com/MuseScoreFonts/Leland), SIL Open Font License 1.1 (`experiments/xmas-overlay/LICENSE-Leland-OFL.txt`).
 - Motion studies (`docs/motion-study/`): made with Astra 6.3 from public videos, which are linked there.
 - Code written with Claude Code.
+
+## License
+
+[MIT](LICENSE), like pfsynth. The exception is the music symbols in `experiments/xmas-overlay/smufl.py`: they come from Leland and stay under the [SIL Open Font License 1.1](experiments/xmas-overlay/LICENSE-Leland-OFL.txt).
